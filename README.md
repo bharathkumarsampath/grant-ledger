@@ -1,0 +1,163 @@
+# Grant Ledger
+
+Open funding programmes, each with the people and organisations that actually won, how much they got, and what the funder said it saw in them.
+
+Most grant directories tell you where to apply. Almost none tell you who won last time, and fewer still tell you why the funder picked them. That second half is the part an applicant can learn from: the funder's own sentence about a past recipient is the closest thing to a statement of what it rewards.
+
+This repo is a data model, a rule, and a seed of records taken all the way through: funder, programme, award, recipient, amount, and the funder's words with a link to where they were published.
+
+```
+data/grants.json        8 records across 6 funders
+schema/grant.schema.json
+scripts/validate.py     python3 scripts/validate.py
+CONTRIBUTING.md         the rule, in checklist form
+```
+
+## The rule
+
+Every record separates three things that are usually blurred together:
+
+1. **Purpose**: what the money is for.
+2. **Reason**: why this recipient was chosen, in the funder's words.
+3. **Source**: the URL where the funder published those words.
+
+If a funder publishes only the recipient and the amount, the record says `none_published`. It does not fill the gap with inference. A reason typed `selection_citation`, `funder_rationale` or `purpose_statement` must be flagged `is_funder_words: true`; a project summary written by the applicant is typed `project_abstract` and flagged `false`. `scripts/validate.py` enforces this.
+
+## The three questions
+
+### 1. Does a global version of indiagrants.org exist?
+
+Not as an open-source, open-data, global directory at that depth. India Grants is India-only: its `data.zip` holds `institutions.csv` (453 institutions) and `grants.csv` (7,167 opportunities) with amounts, currencies, deadlines, eligibility and field classifications. It is open calls only; it carries no recipients.
+
+What exists globally is thinner or narrower:
+
+- **Opengrantindex** (`SIP-01/Opengrantindex`, MIT) is the honest closest match: an open-source, community-maintained index of grants, fellowships, bounties, RFPs, accelerators and prizes, built to join live calls to historical awards. It is real but nascent, with a handful of contributors.
+- **research-atlas** builds a global research funding graph from CORDIS, NSF, NIH and UKRI, but it is academic research only and carries no selection reasons.
+- Deep open datasets exist, but each is one geography: **GrantNav** is UK, **CORDIS** is EU, **Grants.gov** and **USAspending** are US federal.
+- Global directories exist as products, not open data: **EasyGrant** (638 funders), **CapEasy** (3,734 programmes), **GrantsForGlobal**, **The Grant Desk**.
+
+So the global version of India Grants is a commercial directory, not a public dataset.
+
+### 2. Is there a funding version for companies and founders rather than academic researchers?
+
+Yes, and it is crowded, but almost all of it is programmes-only and closed.
+
+| Directory | Scope | Access |
+| --- | --- | --- |
+| CapEasy | 3,734 startup funding programmes, 39 countries | free names and amounts, $2/month for detail |
+| Find Startup Funding | 5,835 programmes, 1,216 open | free/paid |
+| Where to Apply | 723 grants, accelerators and fellowships for founders | free |
+| EasyGrant | opportunities from 638 funders worldwide | free/paid |
+| Firstcheque | 128 funders in 25 countries taking applications from early-stage, solo or bootstrapped founders | free table |
+| The Grant Index, StayClued, businesschain.us, KenjiAI | country and stage slices of the same idea | mixed |
+
+Open-source equivalents are lists rather than data: **awesome-grants**, **Opengrantindex**, **OSS.Fund** (open-source funding only), **Firstcheque**.
+
+None of these carries past recipients. For founder-facing programmes, recipient data is published by the funders themselves and in forms that are hard to aggregate: BIRAC's Biotechnology Ignition Grant publishes awardee PDFs per round with names and proposal reference numbers, no amounts; SBIR/STTR awards sit in USAspending; Innovate UK awards sit in Gateway to Research.
+
+### 3. Does any repo already carry programmes plus past recipients plus the reasons?
+
+Not all three joined together, and no repo carries the reasons as a field. Two of the three exist at scale, and the third exists only inside individual funders.
+
+**Programmes, recipients, amounts and a purpose field, at scale:**
+
+| Source | Size | What is missing |
+| --- | --- | --- |
+| 360Giving GrantNav | 1,466,625 grants, £335.6bn, 341 UK funders, 443,853 recipient organisations and 182,988 individuals, 1991 to 2026 | the reason; it has a description of the grant |
+| funders.opengrants.io | 15,301,816 grant rows, 196,588 US funders, 905,921 resolved recipients, `grant_purpose` column, Apache 2.0 | the reason |
+| DataDawn 990data_public | 14,823,095 grant rows from IRS e-file | the reason |
+| Open Grant Data (`qwntl-labs`, Hugging Face) | 756,453 funders, 95,735 opportunities, 7,525,377 funder-to-recipient edges, 1,810,300 recipients, CC0, June 2026 snapshot, unmaintained | the reason |
+| WHOFUNDS grant graph | every Form 990-PF grant with the recipient's EIN resolved, CC0 | the reason |
+| Candid grants dataset | funders, recipients, purpose | the reason, and it is a paid product |
+| EA Grants Database, oss-funding | 6 EA grantmakers; open-source grants | the reason |
+
+**The reason exists only funder by funder:**
+
+- **Coefficient Giving** (formerly Open Philanthropy) publishes each grant with a writeup that says, in its own words, why it made the grant, and offers a full archive CSV whose `Details` column carries that text.
+- **MacArthur** publishes a citation for every Fellow, and a CSV of all Fellows.
+- **Gates** publishes a `Purpose` field per grant.
+- **Wellcome**, **NSF** and **NIH** publish the funded project's own summary, not a selection rationale.
+
+The nearest thing to all three in one place is Coefficient Giving's own archive: one funder, reasons included, no open calls. No aggregator joins reasons to programmes and recipients, which is the gap this repo is built around.
+
+## The landscape
+
+`Reason` below means a published statement of why this recipient was chosen, not a description of the grant.
+
+| Source | Covers | Open calls | Past awards | Names recipients | Amounts | Reason | Access | Link |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| India Grants | India; research grants, fellowships, travel; 453 institutions, 7,167 opportunities | yes | no | no | ranges | no | open data zip, CC BY-SA 4.0 | https://indiagrants.org |
+| 360Giving GrantNav | UK funders on the 360Giving standard; 1.47M grants, 341 funders | no | yes | yes | yes | no | open, CC BY 4.0 | https://grantnav.threesixtygiving.org |
+| funders.opengrants.io | US foundation grants from filings; 15.3M rows | no | yes | yes | yes | no | open, Apache 2.0 | https://funders.opengrants.io/data |
+| DataDawn 990data_public | IRS e-file grants; 14.8M rows | no | yes | yes | yes | no | public records | https://data.datadawn.org/990data_public/grants |
+| Open Grant Data (qwntl-labs) | 756k US funders, 95.7k opportunities, 7.5M edges, 1.8M recipients | yes | yes | yes | yes | no | CC0, one snapshot | https://huggingface.co/datasets/qwntl-labs/open-grant-data |
+| WHOFUNDS grant graph | every 990-PF grant, recipient EIN resolved | no | yes | yes | yes | no | CC0 | https://github.com/theguysaccount/whofunds-open-grant-graph |
+| Candid grants dataset | global funders, recipients, purpose | no | yes | yes | yes | no | paid | https://data.candid.org/reference/grants-datasets |
+| Grants.gov | US federal funding opportunities | yes | no | no | ceilings | no | open | https://www.grants.gov |
+| USAspending | US federal awards including grants | no | yes | yes | yes | no | open | https://www.usaspending.gov |
+| NIH RePORTER | NIH awards, PIs, organisations, abstracts | no | yes | yes | yes | no | open API | https://reporter.nih.gov |
+| NSF Award Search | NSF awards, abstracts, bulk JSON by year | yes | yes | yes | yes | no | open | https://www.nsf.gov/awardsearch/ |
+| CORDIS | EU framework projects, participants, EU contribution, objectives | no | yes | yes | yes | no | open data | https://cordis.europa.eu/projects |
+| UKRI Gateway to Research | UKRI projects, people, organisations, outcomes | no | yes | yes | yes | no | open | https://gtr.ukri.org |
+| Wellcome funding portfolio | funded people and projects | no | yes | yes | sometimes | no | free | https://wellcome.org/research-funding/funding-portfolio |
+| Gates Committed Grants | grants since 1994 | no | yes | yes | yes | purpose only | free, spreadsheet | https://www.gatesfoundation.org/about/committed-grants |
+| MacArthur Fellows | every Fellow with a citation; CSV of all Fellows | no | yes | yes | yes | yes, per Fellow | free, CSV | https://www.macfound.org/programs/awards/fellows/results |
+| Coefficient Giving grants | grants with writeups; archive CSV with a Details column | no | yes | yes | yes | yes | free, CSV | https://www.openphilanthropy.org/grants/ |
+| rufuspollock/open-philanthropy-grants | archived Open Phil grants database | no | yes | yes | yes | as published by source | CC0 | https://github.com/rufuspollock/open-philanthropy-grants |
+| datasets/giving-data | multi-funder giving data (Open Phil, Yield Giving) | no | yes | yes | yes | no | CC0 | https://github.com/datasets/giving-data |
+| EA Grants Database | 6 effective-altruism grantmakers | no | yes | yes | yes | no | open | https://github.com/Brian-Foerster/EAGrantsDatabase |
+| oss-funding | grants to open-source projects | no | yes | yes | yes | no | Apache 2.0 | https://github.com/opensource-observer/oss-funding |
+| research-atlas | global research funding graph, CORDIS/NSF/NIH/UKRI connectors | no | yes | yes | yes | no | MIT | https://github.com/bucket-foundation/research-atlas |
+| Opengrantindex | open-source global index of grants, bounties, RFPs, accelerators; joins calls to award history | yes | planned | no | sometimes | no | MIT | https://github.com/SIP-01/Opengrantindex |
+| awesome-grants | curated worldwide funding list | yes | no | no | sometimes | no | open | https://github.com/yueyuel/awesome-grants |
+| CapEasy | 3,734 startup funding programmes, 39 countries | yes | no | no | yes | no | $2/month for detail | https://capeasy.co |
+| Find Startup Funding | 5,835 programmes, 1,216 open | yes | no | no | yes | no | free/paid | https://findstartupfunding.com |
+| Where to Apply | 723 grants, accelerators, fellowships for founders | yes | no | no | yes | no | free | https://www.wheretoapply.site |
+| EasyGrant | opportunities from 638 funders | yes | no | no | sometimes | no | free/paid | https://app.easygrant.io/discover |
+| Firstcheque | 128 funders in 25 countries for early-stage founders | yes | no | no | cheque size | no | free table | https://firstcheque.org/funders |
+| Grantmakers.io | US foundation 990 giving history | no | yes | yes | yes | no | free | https://www.grantmakers.io |
+| BIRAC Biotechnology Ignition Grant | Indian biotech ignition grants, awardee PDFs per round | yes | yes | yes | no | no | free PDFs | https://birac.nic.in/big.php |
+| OSS.Fund | directory of open-source funding platforms | n/a | no | no | no | no | free | https://www.oss.fund/directory/ |
+
+## The data model
+
+One JSON object per award, in `data/grants.json`. The fields that carry the idea:
+
+- `recipients[]`: name, type (individual, company, university, nonprofit, government, consortium), location. More than one when an award has co-grantees.
+- `award`: amount, currency, year, date, duration, and an `amount_note` that must say what is missing when the amount is null.
+- `purpose`: what the money is for.
+- `reason.type`: one of `selection_citation`, `funder_rationale`, `purpose_statement`, `project_abstract`, `none_published`.
+- `reason.is_funder_words`: true only when the quoted words are the funder's own about the award.
+- `reason.source_url`: where those words were published.
+- `sources[]`: every page used, and what it gave.
+- `last_verified`: the date the links were last read.
+
+## What is seeded
+
+| Record | Funder | Recipient | Amount | Reason type |
+| --- | --- | --- | --- | --- |
+| macarthur-fellows-2025-tonika-lewis-johnson | MacArthur | Tonika Lewis Johnson | $800,000 | selection_citation |
+| macarthur-fellows-2025-jason-mclellan | MacArthur | Jason McLellan | $800,000 | selection_citation |
+| coefficient-giving-2018-david-manheim | Coefficient Giving | David Manheim | $65,308 | funder_rationale |
+| gates-2026-university-of-melbourne | Gates Foundation | University of Melbourne | $10,242,217 | purpose_statement |
+| gates-2026-monod-bio | Gates Foundation | Monod Bio, Inc. | $3,353,869 | purpose_statement |
+| wellcome-2026-thinking-on-our-feet | Wellcome | 3 grantholders | not published | project_abstract |
+| nsf-2024-award-2413062 | NSF | UCLA | $987,566 | project_abstract |
+| birac-big-24-medical-devices | BIRAC (India) | 18 applicants | not published | none_published |
+
+Two MacArthur records exist to show the citation is written per person. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
+
+## What this repo does not have
+
+- **Reason at scale.** Eight records is a seed, not a corpus. The reason field exists funder by funder, and adding funders is manual work.
+- **India beyond names.** ANRF, DST and BIRAC publish awardee lists in PDFs without amounts or rationale.
+- **Open calls.** This is an award ledger. The live opportunity side is better served by India Grants, GrantNav and the funder's own site.
+- **Any inferred reason.** Where a funder is silent, the record says so.
+
+## Contributing
+
+Read `CONTRIBUTING.md`. The short version: one award per record, every reason traceable to a URL the funder published, and `none_published` when there is no such statement.
+
+## Licence
+
+Data and text: CC BY 4.0. Quotes from funders remain theirs, reproduced with a link to the source.
