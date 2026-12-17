@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a seed of records taken all the way through: funder, programme, award, recipient, amount, and the funder's words with a link to where they were published.
 
 ```
-data/grants.json        66 records across 6 funders
+data/grants.json        73 records across 9 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -139,8 +139,11 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | MacArthur Foundation (Fellows) | 47 | selection_citation |
 | Coefficient Giving (formerly Open Philanthropy) | 9 | funder_rationale, purpose_statement |
 | Bill & Melinda Gates Foundation | 4 | purpose_statement |
-| Wellcome Trust | 1 | project_abstract |
 | US National Science Foundation | 4 | project_abstract |
+| Alfred P. Sloan Foundation | 3 | purpose_statement |
+| European Commission (Horizon Europe, via CORDIS) | 2 | project_abstract |
+| John S. and James L. Knight Foundation | 2 | purpose_statement |
+| Wellcome Trust | 1 | project_abstract |
 | BIRAC, Government of India | 1 | none_published |
 
 The MacArthur block is the 2023 and 2022 classes, forty-five Fellows, each with the Foundation's own citation. The Coefficient Giving block mixes older pages that explain the decision with newer pages that only state the purpose, typed accordingly. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
