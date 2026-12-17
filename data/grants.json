@@ -2860,5 +2860,242 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Computer Science and Electrical Engineering. Age 45 at the time of the award."
+  },
+  {
+    "id": "gates-2026-ethiopia-agricultural-transformation-institute",
+    "funder": {
+      "name": "Bill & Melinda Gates Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.gatesfoundation.org/about/committed-grants"
+    },
+    "programme": {
+      "name": "Global Growth & Opportunity, Agricultural Development",
+      "cycle": "2026",
+      "url": "https://www.gatesfoundation.org/about/committed-grants",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Ethiopia Agricultural Transformation Institute",
+        "type": "government",
+        "location": "Addis Ababa, Ethiopia"
+      }
+    ],
+    "award": {
+      "amount": 2405001,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-11",
+      "duration_months": 36,
+      "amount_note": "Committed amount."
+    },
+    "purpose": "To build an AI driven agricultural advisory service in Ethiopia, hosted by the Ministry of Agriculture.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "to build an AI driven agricultural advisory service in Ethiopia, hosted by the Ministry of Agriculture",
+      "is_funder_words": true,
+      "source_url": "https://www.gatesfoundation.org/about/committed-grants/2026/11/inv-043016"
+    },
+    "sources": [
+      {
+        "url": "https://www.gatesfoundation.org/about/committed-grants/2026/11/inv-043016",
+        "what": "Grant page: purpose, division, date, region, committed amount, topic, duration, grantee location"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A government recipient in Africa, which is the case a founder building for public systems would want to see."
+  },
+  {
+    "id": "gates-2026-blue-lake-biotechnology",
+    "funder": {
+      "name": "Bill & Melinda Gates Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.gatesfoundation.org/about/committed-grants"
+    },
+    "programme": {
+      "name": "Global Health, Pneumonia & Pandemic Preparedness",
+      "cycle": "2026",
+      "url": "https://www.gatesfoundation.org/about/committed-grants",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Blue Lake Biotechnology Inc",
+        "type": "company",
+        "location": "Athens, Georgia, US"
+      }
+    ],
+    "award": {
+      "amount": 4999999,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-10",
+      "duration_months": 23,
+      "amount_note": "Committed amount."
+    },
+    "purpose": "To evaluate a low-cost intranasal-administered vaccine to prevent symptomatic respiratory syncytial virus infection in young children in low-and-middle income countries.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "To evaluate a low-cost intranasal-administered vaccine to prevent symptomatic respiratory syncytial virus infection in young children in low-and-middle income countries",
+      "is_funder_words": true,
+      "source_url": "https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-111115"
+    },
+    "sources": [
+      {
+        "url": "https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-111115",
+        "what": "Grant page: purpose, division, date, region, committed amount, topic, duration, grantee location"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A company receiving a near-$5m product development grant, which is the founder-facing shape of Gates money."
+  },
+  {
+    "id": "nsf-2026-award-2615594",
+    "funder": {
+      "name": "US National Science Foundation",
+      "country": "US",
+      "type": "government agency",
+      "awards_index": "https://www.nsf.gov/awardsearch/"
+    },
+    "programme": {
+      "name": "Evo Patterns & Processes (Collaborative Research)",
+      "cycle": "2026",
+      "url": "https://www.nsf.gov/awardsearch/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Virginia Polytechnic Institute and State University",
+        "type": "university",
+        "location": "Blacksburg, Virginia, US"
+      }
+    ],
+    "award": {
+      "amount": 240549,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-06-24",
+      "duration_months": null,
+      "amount_note": "Funds obligated, as published in the award record. One half of a collaborative award."
+    },
+    "purpose": "An integrated phylogenomic, morphological and ecological framework for Anopheline mosquitoes, the vectors of malaria.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Anopheline mosquitoes are among the deadliest animals on Earth, serving as key vectors for many zoonotic illnesses, including but not limited to malaria. The World Health Organization estimates that malaria alone caused 610,000 deaths and 282 million cases worldwide in 2024, most of them children in sub-Saharan Africa.",
+      "is_funder_words": false,
+      "source_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2615594"
+    },
+    "sources": [
+      {
+        "url": "https://api.nsf.gov/services/v1/awards/2615594.json",
+        "what": "NSF Award Search API record: title, awardee, funds obligated, date, program, PI, abstract"
+      },
+      {
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2615594",
+        "what": "Public award page"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "PI Anton Suvorov. The abstract is the applicant's, not the review panel's reasoning, so it is typed project_abstract."
+  },
+  {
+    "id": "nsf-2026-award-2633627",
+    "funder": {
+      "name": "US National Science Foundation",
+      "country": "US",
+      "type": "government agency",
+      "awards_index": "https://www.nsf.gov/awardsearch/"
+    },
+    "programme": {
+      "name": "Electronic/Photonic Materials (CAREER)",
+      "cycle": "2026",
+      "url": "https://www.nsf.gov/awardsearch/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Cornell University",
+        "type": "university",
+        "location": "Ithaca, New York, US"
+      }
+    ],
+    "award": {
+      "amount": 532572,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-12-09",
+      "duration_months": null,
+      "amount_note": "Funds obligated, as published in the award record."
+    },
+    "purpose": "Excitonic and photonic programming of spin torque in a magnetic semiconductor, for energy-efficient computing.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Everyday computers consume substantial energy moving data between processors and memory. Magnetic materials offer a way reduce energy usage by combining information processing and storage in a single platform. This CAREER project explores how light can control both functions in a magnetic semiconductor.",
+      "is_funder_words": false,
+      "source_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2633627"
+    },
+    "sources": [
+      {
+        "url": "https://api.nsf.gov/services/v1/awards/2633627.json",
+        "what": "NSF Award Search API record: title, awardee, funds obligated, date, program, PI, abstract"
+      },
+      {
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2633627",
+        "what": "Public award page"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "PI Youn Jue Bae. A CAREER award, which is the early-career faculty track."
+  },
+  {
+    "id": "nsf-2026-award-2535052",
+    "funder": {
+      "name": "US National Science Foundation",
+      "country": "US",
+      "type": "government agency",
+      "awards_index": "https://www.nsf.gov/awardsearch/"
+    },
+    "programme": {
+      "name": "EPSCoR Graduate Fellowship Program (EGFP)",
+      "cycle": "2026",
+      "url": "https://www.nsf.gov/awardsearch/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "University of Montana",
+        "type": "university",
+        "location": "Missoula, Montana, US"
+      }
+    ],
+    "award": {
+      "amount": 1113000,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-09-01",
+      "duration_months": null,
+      "amount_note": "Funds obligated, as published in the award record."
+    },
+    "purpose": "Graduate fellowships to propel wildfire research in Montana, funded through NSF EPSCoR.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "The National Science Foundation (NSF), NSF EPSCoR Graduate Fellowship Program (EGFP) supports EGFP designated institutions/programs in EPSCoR jurisdictions by providing funding for graduate fellowships for eligible applicants. This award at the University of Montana seeks to enhance research competitiveness and capacity through an investment in talent development.",
+      "is_funder_words": false,
+      "source_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535052"
+    },
+    "sources": [
+      {
+        "url": "https://api.nsf.gov/services/v1/awards/2535052.json",
+        "what": "NSF Award Search API record: title, awardee, funds obligated, date, program, PI, abstract"
+      },
+      {
+        "url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2535052",
+        "what": "Public award page"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "PI Paul Lukacs. An institutional capacity award rather than a single project, which is why the abstract reads like a programme rule."
   }
 ]
