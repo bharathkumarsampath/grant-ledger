@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a corpus of records taken all the way through: funder, programme, award, recipient, amount, the funder's words with a link to where they were published, and whether a person can act on the programme.
 
 ```
-data/grants.json        104 records across 25 funders
+data/grants.json        109 records across 25 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -100,6 +100,31 @@ A citation with no way in is a museum piece. Every record carries a `route`, and
 | entry | 1 | a submission route with published rules |
 | nomination | 60 | laureates are nominated by invited people |
 | invitation_only | 22 | grants are made by invitation |
+
+## What the winners have in common
+
+One line per funder, drawn only from the records in this repo and only where the pattern is visible across them. Funders with a single record are left out, because one award is not a pattern.
+
+| Funder | Records | The pattern across its published reasons |
+| --- | --- | --- |
+| John D. and Catherine T. MacArthur Foundation | 47 | Every citation is a single phrase opening with a gerund that says what the person's work does to a field or a community. None names a degree, a post, an institution or a prior prize, and none is longer than one sentence. |
+| Coefficient Giving (formerly Open Philanthropy) | 9 | Each writeup justifies the decision by fit with a named focus area, by prior support, or by the funder's view that an area is neglected. Several say the amount was set by a committee's judgment rather than by the proposal alone. |
+| Columbia University (Pulitzer Prizes) | 4 | Each citation names the reporting and its effect in one sentence, and the board publishes citations for the finalists who lost as well as the winners. |
+| Right Livelihood Foundation | 3 | Each citation is a single sentence beginning For that names a change in power or practice, not a body of research or a career. |
+| US National Science Foundation | 6 | Every abstract opens with a problem and then describes the method. None explains why this proposal was selected over the others reviewed. |
+| Bill & Melinda Gates Foundation | 4 | All four read as a deliverable beginning To: to build, to create, to evaluate. None is a judgment about the grantee. |
+| John S. and James L. Knight Foundation | 5 | Each describes the local project's effect rather than the organisation's record or capacity. |
+| William and Flora Hewlett Foundation | 4 | Each pairs a short purpose line with a description of the grantee organisation. None explains why this grantee was chosen. |
+| Alfred P. Sloan Foundation | 3 | All three describe a pathway outcome for students, such as entering graduate study, rather than the research itself. |
+| Wellcome Trust | 3 | Each is the grantholder's own summary and opens with a gap in knowledge or a burden of disease, not with the team's track record. |
+| European Commission (Horizon Europe) | 2 | Both objectives are written by the consortium, describe the problem and the work, and report no evaluation of the proposal. |
+| Infosys Science Foundation | 2 | Both citations name the specific result and are written in the foundation's voice: the prize is awarded to the laureate for a named contribution. |
+| International Mathematical Union | 2 | Both citations name the specific theorems or conjectures solved rather than the field or the person's standing. |
+| European Innovation Council (EIC Accelerator) | 2 | Each recipient gets a one-line description of the technology. No company's case is explained. |
+| Echoing Green | 2 | Both entries are the organisation's own overview. The selection panel's reasoning is not published. |
+| Biotechnology Industry Research Assistance Council (BIRAC), Government of India | 2 | Both rounds publish applicant names and selection scores. Neither publishes a reason or an amount. |
+
+The file behind this table is `data/funders.json`, with the basis for each line (how many citations it rests on).
 
 ## The landscape
 
