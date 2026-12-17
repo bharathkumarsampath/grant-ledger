@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a seed of records taken all the way through: funder, programme, award, recipient, amount, and the funder's words with a link to where they were published.
 
 ```
-data/grants.json        73 records across 9 funders
+data/grants.json        77 records across 10 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -144,13 +144,14 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | European Commission (Horizon Europe, via CORDIS) | 2 | project_abstract |
 | John S. and James L. Knight Foundation | 2 | purpose_statement |
 | Wellcome Trust | 1 | project_abstract |
+| William and Flora Hewlett Foundation | 4 | purpose_statement |
 | BIRAC, Government of India | 1 | none_published |
 
 The MacArthur block is the 2023 and 2022 classes, forty-five Fellows, each with the Foundation's own citation. The Coefficient Giving block mixes older pages that explain the decision with newer pages that only state the purpose, typed accordingly. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
 
 ## What this repo does not have
 
-- **Reason at scale.** Eight records is a seed, not a corpus. The reason field exists funder by funder, and adding funders is manual work.
+- **Reason at scale.** 77 records is a corpus of seeds, not coverage. The reason field exists funder by funder, and adding funders is manual work: each one needs its award pages read and its reason typed honestly.
 - **India beyond names.** ANRF, DST and BIRAC publish awardee lists in PDFs without amounts or rationale.
 - **Open calls.** This is an award ledger. The live opportunity side is better served by India Grants, GrantNav and the funder's own site.
 - **Any inferred reason.** Where a funder is silent, the record says so.
