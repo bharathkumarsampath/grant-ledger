@@ -1,0 +1,397 @@
+[
+  {
+    "id": "macarthur-fellows-2025-tonika-lewis-johnson",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2025",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Tonika Lewis Johnson",
+        "type": "individual",
+        "location": "Chicago, Illinois, US"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025-10-08",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work as a photographer and social justice artist.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Documenting disparities in Chicago's neighborhoods through participatory art projects that empower residents to confront and disrupt these inequities.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2025/tonika-lewis-johnson"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2025/tonika-lewis-johnson",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      },
+      {
+        "url": "https://www.macfound.org/programs/awards/fellows/",
+        "what": "Programme page: the fellowship is an $800,000, no-strings-attached award"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The one-line citation is the Foundation's published statement of why this Fellow was chosen. The longer 'About Tonika's Work' section on the same page describes the work itself."
+  },
+  {
+    "id": "macarthur-fellows-2025-jason-mclellan",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2025",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Jason McLellan",
+        "type": "individual",
+        "location": "Austin, Texas, US"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025-10-08",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work as a structural biologist.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Characterizing and engineering viral protein structures to develop vaccines for infectious diseases.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2025/jason-mclellan"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2025/jason-mclellan",
+        "what": "Fellow page: citation, biography, and a long account of the work (RSV and SARS-CoV-2 spike protein stabilisation)"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Second record from the same programme, to show that the citation is written per recipient and is not a programme blurb."
+  },
+  {
+    "id": "coefficient-giving-2018-david-manheim",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Biosecurity & Pandemic Preparedness",
+      "cycle": "2018",
+      "url": "https://coefficientgiving.org/funds/biosecurity-pandemic-preparedness/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "David Manheim",
+        "type": "individual",
+        "location": ""
+      }
+    ],
+    "award": {
+      "amount": 65308,
+      "currency": "USD",
+      "year": 2018,
+      "date": "2018-01-23",
+      "duration_months": null,
+      "amount_note": "Contractor agreement."
+    },
+    "purpose": "A research and analysis project evaluating existential risk from infectious disease.",
+    "reason": {
+      "type": "funder_rationale",
+      "text": "David was identified through our Biosecurity Risk Assessment RFP. We decided to support the work because (1) we believe rigorous risk assessment focused on global catastrophic biological risks will help us and other potential actors better understand and respond to these risks and (2) we want to enable field growth by empowering talented early-career individuals interested in averting potential global catastrophic biological risks, which we see as an important and neglected issue.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/david-manheim-research-on-existential-risk-from-infectious-disease/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/david-manheim-research-on-existential-risk-from-infectious-disease/",
+        "what": "Grant page: amount, date, what the work is, and why the funder supported it"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The clearest example of a funder stating its reason in its own words: the page separates what the grantee will do from why the grant was made."
+  },
+  {
+    "id": "gates-2026-university-of-melbourne",
+    "funder": {
+      "name": "Bill & Melinda Gates Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.gatesfoundation.org/about/committed-grants"
+    },
+    "programme": {
+      "name": "Global Health",
+      "cycle": "2026",
+      "url": "https://www.gatesfoundation.org/about/committed-grants",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "University of Melbourne",
+        "type": "university",
+        "location": "Melbourne, Victoria, Australia"
+      }
+    ],
+    "award": {
+      "amount": 10242217,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-10",
+      "duration_months": 26,
+      "amount_note": "Committed amount."
+    },
+    "purpose": "To build a comprehensive set of systems biology and AI-driven initiatives aimed at designing oral polio vaccine candidates that minimize reversion and recombination risks while preserving and enhancing safety and immunogenicity.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "To build a comprehensive set of systems biology and AI-driven initiatives aimed at designing oral polio vaccine candidates that minimize reversion and recombination risks while preserving and enhancing safety and immunogenicity.",
+      "is_funder_words": true,
+      "source_url": "https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-108512"
+    },
+    "sources": [
+      {
+        "url": "https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-108512",
+        "what": "Grant page: purpose, division, date, region, committed amount, grant topic, duration, grantee location"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Gates publishes what the money is for, not why this grantee was chosen. The record is typed purpose_statement so nobody reads it as a selection rationale."
+  },
+  {
+    "id": "gates-2026-monod-bio",
+    "funder": {
+      "name": "Bill & Melinda Gates Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.gatesfoundation.org/about/committed-grants"
+    },
+    "programme": {
+      "name": "Global Health",
+      "cycle": "2026",
+      "url": "https://www.gatesfoundation.org/about/committed-grants",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Monod Bio, Inc.",
+        "type": "company",
+        "location": "Seattle, Washington, US"
+      }
+    ],
+    "award": {
+      "amount": 3353869,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-10",
+      "duration_months": 25,
+      "amount_note": "Committed amount."
+    },
+    "purpose": "To create affordable, high-sensitivity malaria diagnostic reagents using computational protein design, enabling accurate detection across species and improving access to reliable testing in low-resource settings.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "To create affordable, high-sensitivity malaria diagnostic reagents using computational protein design, enabling accurate detection across species and improving access to reliable testing in low-resource settings.",
+      "is_funder_words": true,
+      "source_url": "https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-097005"
+    },
+    "sources": [
+      {
+        "url": "https://www.gatesfoundation.org/about/committed-grants/2026/10/inv-097005",
+        "what": "Grant page: purpose, division, date, committed amount, topic (Malaria), duration, grantee location"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A company recipient, which is the case a founder-facing reader cares about."
+  },
+  {
+    "id": "wellcome-2026-thinking-on-our-feet",
+    "funder": {
+      "name": "Wellcome Trust",
+      "country": "UK",
+      "type": "charitable foundation",
+      "awards_index": "https://wellcome.org/research-funding/funding-portfolio/funded-grants"
+    },
+    "programme": {
+      "name": "Wellcome Discovery / Research award (funded grants portfolio)",
+      "cycle": "2026",
+      "url": "https://wellcome.org/research-funding/funding-portfolio",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Dr Duncan Wilson",
+        "type": "individual",
+        "location": "University of Manchester, UK"
+      },
+      {
+        "name": "Dr Neil Pemberton",
+        "type": "individual",
+        "location": "University of Manchester, UK"
+      },
+      {
+        "name": "Dr Lucy Burke",
+        "type": "individual",
+        "location": "Manchester Metropolitan University, UK"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "GBP",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "Wellcome's public page for this award lists the year, the grantholders and a project summary but no award amount. Recorded as null rather than estimated."
+    },
+    "purpose": "The first humanities-led exploration of clubfoot, combining historical, archival, creative and participatory methods.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Thinking on Our Feet is the first humanities-led exploration of clubfoot, a common but overlooked physical impairment, the medical treatment of which raises provocative questions around the meaning of care, pain and 'cure'.",
+      "is_funder_words": false,
+      "source_url": "https://wellcome.org/research-funding/funding-portfolio/funded-grants/thinking-our-feet-past-present-and-future-clubfoot"
+    },
+    "sources": [
+      {
+        "url": "https://wellcome.org/research-funding/funding-portfolio/funded-grants/thinking-our-feet-past-present-and-future-clubfoot",
+        "what": "Grant page: year of award, grantholders and institutions, project summary"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The project summary is the applicants' description of the work, published by the funder. It is not Wellcome saying why it chose this team, so is_funder_words is false."
+  },
+  {
+    "id": "nsf-2024-award-2413062",
+    "funder": {
+      "name": "US National Science Foundation",
+      "country": "US",
+      "type": "government agency",
+      "awards_index": "https://www.nsf.gov/awardsearch/"
+    },
+    "programme": {
+      "name": "Molecular Biophysics (MCB/PHY), NSF-ANR collaboration",
+      "cycle": "2024",
+      "url": "https://www.nsf.gov/awardsearch/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "University of California-Los Angeles",
+        "type": "university",
+        "location": "Los Angeles, California, US"
+      }
+    ],
+    "award": {
+      "amount": 987566,
+      "currency": "USD",
+      "year": 2024,
+      "date": "2024-12-11",
+      "duration_months": null,
+      "amount_note": "Funds obligated, as published in the award record."
+    },
+    "purpose": "Connecting in vivo and in vitro experiments on viral RNA translation and capsid self-assembly.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Coming out of the most severe and destructive viral pandemic of the past 100 years, the importance of understanding how viruses 'work' is clear. Most viruses - including polio, yellow fever, Dengue, and SARS, etc. - have RNA genomes that are quickly turned or 'translated' into viral proteins in host cells that self-assembled into new virus particles called capsids. Elucidating how this process happens is a high priority for preventing and treating these infections.",
+      "is_funder_words": false,
+      "source_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2413062"
+    },
+    "sources": [
+      {
+        "url": "https://api.nsf.gov/services/v1/awards.json?keyword=polio&rpp=3",
+        "what": "NSF Award Search API: id, title, awardee, funds obligated, date, program, abstract"
+      },
+      {
+        "url": "https://www.nsf.gov/awardsearch/",
+        "what": "Award Search interface; bulk JSON downloads by year"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "NSF publishes the abstract the applicant submitted and the amount, but not the review panel's reasons. Recorded as project_abstract."
+  },
+  {
+    "id": "birac-big-24-medical-devices",
+    "funder": {
+      "name": "Biotechnology Industry Research Assistance Council (BIRAC), Government of India",
+      "country": "IN",
+      "type": "government-backed biotech agency",
+      "awards_index": "https://birac.nic.in/big.php"
+    },
+    "programme": {
+      "name": "Biotechnology Ignition Grant (BIG), round 24",
+      "cycle": "BIG-24",
+      "url": "https://birac.nic.in/big.php",
+      "open_calls": true
+    },
+    "recipients": [
+      {"name": "Trish-I", "type": "company", "location": "India"},
+      {"name": "Mr. Davinder Siwal", "type": "individual", "location": "India"},
+      {"name": "Biolockey Healthworks Pvt. Ltd", "type": "company", "location": "India"},
+      {"name": "CrisprBits Private Limited", "type": "company", "location": "India"},
+      {"name": "Mr. Samir K. Maji", "type": "individual", "location": "India"},
+      {"name": "Mr. Vinay Kumar Diddi", "type": "individual", "location": "India"},
+      {"name": "Mr Banhimitra Kundu", "type": "individual", "location": "India"},
+      {"name": "Ms. Jayanti Kumari", "type": "individual", "location": "India"},
+      {"name": "Ms. Devhuti Palan", "type": "individual", "location": "India"},
+      {"name": "Diagopreutic Private limited", "type": "company", "location": "India"},
+      {"name": "Papyrus Diagnostics Private Limited", "type": "company", "location": "India"},
+      {"name": "Curexel Technologies Private Limited", "type": "company", "location": "India"},
+      {"name": "ForschmedX Private Limited", "type": "company", "location": "India"},
+      {"name": "Samaritan AI Private Limited", "type": "company", "location": "India"},
+      {"name": "Mr. Himank Agrawal", "type": "individual", "location": "India"},
+      {"name": "Genoscope Private Limited", "type": "company", "location": "India"},
+      {"name": "Galanto Innovations Pvt Ltd", "type": "company", "location": "India"},
+      {"name": "Neo Avishkars Private Limited", "type": "company", "location": "India"}
+    ],
+    "award": {
+      "amount": null,
+      "currency": "INR",
+      "year": 2025,
+      "date": "2025",
+      "duration_months": null,
+      "amount_note": "The published awardee list gives proposal reference numbers and applicant names only: no per-award amount."
+    },
+    "purpose": "Early-stage biotech ignition funding for the medical devices and diagnostics category of BIG round 24.",
+    "reason": {
+      "type": "none_published",
+      "text": "",
+      "is_funder_words": false,
+      "source_url": "https://birac.nic.in/webcontent/1759752792_big_24_awardees.pdf"
+    },
+    "sources": [
+      {
+        "url": "https://birac.nic.in/webcontent/1759752792_big_24_awardees.pdf",
+        "what": "Final list of BIG 24 awardees, medical devices and diagnostics category: proposal reference and applicant name"
+      },
+      {
+        "url": "https://birac.nic.in/big.php",
+        "what": "Programme page for the Biotechnology Ignition Grant"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Included because it is the honest Indian case: recipients are published, amounts and reasons are not. The record keeps the recipients and says none_published rather than inventing a rationale."
+  }
+]
