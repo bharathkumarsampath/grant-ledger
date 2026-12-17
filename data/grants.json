@@ -5382,5 +5382,164 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "PI James Stoeckel."
+  },
+  {
+    "id": "knight-cities-2026-aberdeen-public-library",
+    "funder": {
+      "name": "John S. and James L. Knight Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://knightfoundation.org/"
+    },
+    "programme": {
+      "name": "Knight Cities Challenge 2026",
+      "cycle": "2026",
+      "url": "https://knightfoundation.org/knight-cities-challenge/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "K.O. Lee Aberdeen Public Library",
+        "type": "government",
+        "location": "Aberdeen, South Dakota, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-10",
+      "duration_months": null,
+      "amount_note": "The recipients page lists the 29 projects but not individual grant amounts; the programme is a $5 million open call."
+    },
+    "purpose": "Bringing residents together through food, art, music and storytelling that celebrates diverse cultures.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "Bringing residents together through food, art, music, and storytelling that celebrates diverse cultures.",
+      "is_funder_words": true,
+      "source_url": "https://knightfoundation.org/knight-cities-challenge/"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Individuals and organisations across Knight's 26 communities.",
+      "how": "Submit an idea when the challenge opens; the 2026 round is closed and the next is announced on the programme page.",
+      "url": "https://knightfoundation.org/knight-cities-challenge/",
+      "deadline": "Annual round; the 2026 cohort has been selected.",
+      "notes": "A $5 million open call."
+    },
+    "sources": [
+      {
+        "url": "https://knightfoundation.org/knight-cities-challenge/",
+        "what": "Programme page: the open call, the 29 recipients and a description of each project"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "An open call where the winners and their project descriptions are published: the actionable shape the repo is trying to carry."
+  },
+  {
+    "id": "knight-cities-2026-city-of-akron",
+    "funder": {
+      "name": "John S. and James L. Knight Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://knightfoundation.org/"
+    },
+    "programme": {
+      "name": "Knight Cities Challenge 2026",
+      "cycle": "2026",
+      "url": "https://knightfoundation.org/knight-cities-challenge/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "City of Akron",
+        "type": "government",
+        "location": "Akron, Ohio, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-10",
+      "duration_months": null,
+      "amount_note": "The recipients page lists the 29 projects but not individual grant amounts; the programme is a $5 million open call."
+    },
+    "purpose": "Developing a tool that provides near real-time conditions and safety information for recreational use of the Cuyahoga River.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "Developing a tool that provides near real-time conditions and safety information for recreational use of the Cuyahoga River.",
+      "is_funder_words": true,
+      "source_url": "https://knightfoundation.org/knight-cities-challenge/"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Individuals and organisations across Knight's 26 communities.",
+      "how": "Submit an idea when the challenge opens; the 2026 round is closed.",
+      "url": "https://knightfoundation.org/knight-cities-challenge/",
+      "deadline": "Annual round.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://knightfoundation.org/knight-cities-challenge/",
+        "what": "Programme page: the open call and the 29 recipients"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "knight-cities-2026-steps-coalition",
+    "funder": {
+      "name": "John S. and James L. Knight Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://knightfoundation.org/"
+    },
+    "programme": {
+      "name": "Knight Cities Challenge 2026",
+      "cycle": "2026",
+      "url": "https://knightfoundation.org/knight-cities-challenge/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Steps Coalition",
+        "type": "nonprofit",
+        "location": "Biloxi, Mississippi, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-10",
+      "duration_months": null,
+      "amount_note": "The recipients page lists the 29 projects but not individual grant amounts; the programme is a $5 million open call."
+    },
+    "purpose": "Equipping NGO leaders and residents in East Biloxi with skills in resilient community development.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "Equipping NGO leaders and residents in East Biloxi with skills in resilient community development.",
+      "is_funder_words": true,
+      "source_url": "https://knightfoundation.org/knight-cities-challenge/"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Individuals and organisations across Knight's 26 communities.",
+      "how": "Submit an idea when the challenge opens; the 2026 round is closed.",
+      "url": "https://knightfoundation.org/knight-cities-challenge/",
+      "deadline": "Annual round.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://knightfoundation.org/knight-cities-challenge/",
+        "what": "Programme page: the open call and the 29 recipients"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
   }
 ]
