@@ -1735,5 +1735,1130 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "A renewal where the page states the purpose and the prior grant, but not why the renewal was approved."
+  },
+  {
+    "id": "macarthur-fellows-2022-amanda-williams",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Amanda Williams",
+        "type": "individual",
+        "location": "Chicago, Illinois"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Reimagining public space to expose the complex ways that value, both cultural and economic, intersects with race in the built environment.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/amanda-williams"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/amanda-williams",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 48 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-danna-freedman",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Danna Freedman",
+        "type": "individual",
+        "location": "Cambridge, Massachusetts"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Creating novel molecular materials with unique properties directly relevant to quantum information technologies.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/danna-freedman"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/danna-freedman",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Chemistry. Age 41 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-emily-wang",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Emily Wang",
+        "type": "individual",
+        "location": "New Haven, Connecticut"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-09-26",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Partnering with people recently released from prison to address their needs and the ways that incarceration influences chronic health conditions.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/emily-wang"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/emily-wang",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Public Health and Biomedical/Health Sciences. Age 47 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-ikue-mori",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Ikue Mori",
+        "type": "individual",
+        "location": "New York, New York"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Transforming the use of percussion in improvisation and expanding the boundaries of machine-based music.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/ikue-mori"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/ikue-mori",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 68 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-jenna-jambeck",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Jenna Jambeck",
+        "type": "individual",
+        "location": "Athens, Georgia"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Investigating the scale and pathways of plastic pollution and galvanizing efforts to address plastic waste.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/jenna-jambeck"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/jenna-jambeck",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil and Environmental Engineering. Age 48 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-jennifer-carlson",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Jennifer Carlson",
+        "type": "individual",
+        "location": "Tucson, Arizona"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Uncovering the motivations, assumptions, and social forces that drive gun ownership and shape gun culture in the United States.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/jennifer-carlson"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/jennifer-carlson",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Sociology. Age 40 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-joseph-drew-lanham",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Joseph Drew Lanham",
+        "type": "individual",
+        "location": "Clemson, South Carolina"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-09-26",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Creating a new model of conservation that combines conservation science with personal, historical, and cultural narratives of nature.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/joseph-drew-lanham"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/joseph-drew-lanham",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Conservation. Age 57 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-june-huh",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "June Huh",
+        "type": "individual",
+        "location": "Princeton, New Jersey"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Discovering underlying connections between disparate areas of mathematics and proving long-standing mathematical conjectures.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/june-huh"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/june-huh",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 39 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-kiese-laymon",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Kiese Laymon",
+        "type": "individual",
+        "location": "Houston, Texas"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Bearing witness to the myriad forms of violence that mark the Black experience in formally inventive fiction and nonfiction.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/kiese-laymon"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/kiese-laymon",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Fiction and Nonfiction Writing. Age 48 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-loretta-j-ross",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Loretta J. Ross",
+        "type": "individual",
+        "location": "Northampton, Massachusetts"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Shaping a visionary paradigm linking social justice, human rights, and reproductive justice.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/loretta-j-ross"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/loretta-j-ross",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Health Policy. Age 69 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-martha-gonzalez",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Martha Gonzalez",
+        "type": "individual",
+        "location": "Claremont, California"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Strengthening cross-border ties and advancing participatory methods of artistic knowledge production in the service of social justice.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/martha-gonzalez"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/martha-gonzalez",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Musicology and Ethnomusicology. Age 50 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-melanie-matchett-wood",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Melanie Matchett Wood",
+        "type": "individual",
+        "location": "Cambridge, Massachusetts"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-09-26",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Addressing foundational questions in number theory from the perspective of arithmetic statistics.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/melanie-matchett-wood"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/melanie-matchett-wood",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 41 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-monica-kim",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Monica Kim",
+        "type": "individual",
+        "location": "Madison, Wisconsin"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Examining the interplay between U.S. foreign policy, military intervention, processes of decolonization, and individual rights in regional settings around the globe.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/monica-kim"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/monica-kim",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 44 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-moriba-jah",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Moriba Jah",
+        "type": "individual",
+        "location": "Austin, Texas"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Envisioning transparent and collaborative solutions for creating a circular space economy that improves oversight of Earth’s orbital spheres.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/moriba-jah"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/moriba-jah",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Aerospace Engineering. Age 51 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-p-gabrielle-foreman",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "P. Gabrielle Foreman",
+        "type": "individual",
+        "location": "University Park, Pennsylvania"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Catalyzing inquiry into historic nineteenth-century collective Black organizing efforts through initiatives such as the Colored Conventions Project.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/p-gabrielle-foreman"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/p-gabrielle-foreman",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 58 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-paul-chan",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Paul Chan",
+        "type": "individual",
+        "location": "New York, New York"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Testing the capacity of art to make human experience available for critical reflection and to effect social change.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/paul-chan"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/paul-chan",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 49 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-priti-krishtel",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Priti Krishtel",
+        "type": "individual",
+        "location": "Oakland, California"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Exposing the inequities in the patent system to increase access to affordable, life-saving medications on a global scale.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/priti-krishtel"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/priti-krishtel",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Privacy and Intellectual Property. Age 44 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-reuben-jonathan-miller",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Reuben Jonathan Miller",
+        "type": "individual",
+        "location": "Chicago, Illinois"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Tracing the long-term consequences that incarceration and re-entry systems have on the lives of individuals and their families.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/reuben-jonathan-miller"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/reuben-jonathan-miller",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Sociology. Age 46 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-robin-wall-kimmerer",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Robin Wall Kimmerer",
+        "type": "individual",
+        "location": "Syracuse, New York"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Articulating an alternative vision of environmental stewardship informed by traditional ecological knowledge.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/robin-wall-kimmerer"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/robin-wall-kimmerer",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Plant Sciences and Forestry/Forest Science. Age 69 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-sky-hopinka",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Sky Hopinka",
+        "type": "individual",
+        "location": "Annandale-on-Hudson, New York"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Combining imagery and language in films and videos that offer new strategies of representation for the expression of Indigenous worldviews.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/sky-hopinka"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/sky-hopinka",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Moving Image. Age 38 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-steven-prohira",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Steven Prohira",
+        "type": "individual",
+        "location": "Lawrence, Kansas"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Challenging conventional theories and engineering new tools to detect ultra-high energy sub-atomic particles that could hold clues to long-held mysteries of our universe.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/steven-prohira"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/steven-prohira",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Physics. Age 35 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-steven-ruggles",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Steven Ruggles",
+        "type": "individual",
+        "location": "Minneapolis, Minnesota"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Setting new standards in quantitative historical research by building the world’s largest publicly available database of population statistics.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/steven-ruggles"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/steven-ruggles",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 67 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-tavares-strachan",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Tavares Strachan",
+        "type": "individual",
+        "location": "New York, New York"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-09-26",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Expanding the possibilities for what art can be and illuminating overlooked contributions of marginalized figures throughout history.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/tavares-strachan"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/tavares-strachan",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 42 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-tomeka-reid",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Tomeka Reid",
+        "type": "individual",
+        "location": "Chicago, Illinois"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Forging a unique jazz sound that draws from a range of musical traditions and expanding the expressive possibilities of the cello in improvised music.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/tomeka-reid"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/tomeka-reid",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 44 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2022-yejin-choi",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2022",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Yejin Choi",
+        "type": "individual",
+        "location": "Seattle, Washington"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2022,
+      "date": "2022-10-12",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Using natural language processing to develop artificial intelligence systems that can understand language and make inferences about the world.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2022/yejin-choi"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2022/yejin-choi",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Computer Science and Electrical Engineering. Age 45 at the time of the award."
   }
 ]
