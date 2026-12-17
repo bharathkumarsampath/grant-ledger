@@ -1,0 +1,98 @@
+[
+  {
+    "funder": "John D. and Catherine T. MacArthur Foundation",
+    "records": 47,
+    "basis": "47 citations",
+    "winner_pattern": "Every citation is a single phrase opening with a gerund that says what the person's work does to a field or a community. None names a degree, a post, an institution or a prior prize, and none is longer than one sentence."
+  },
+  {
+    "funder": "Coefficient Giving (formerly Open Philanthropy)",
+    "records": 9,
+    "basis": "7 grant writeups",
+    "winner_pattern": "Each writeup justifies the decision by fit with a named focus area, by prior support, or by the funder's view that an area is neglected. Several say the amount was set by a committee's judgment rather than by the proposal alone."
+  },
+  {
+    "funder": "Columbia University (Pulitzer Prizes)",
+    "records": 4,
+    "basis": "4 citations",
+    "winner_pattern": "Each citation names the reporting and its effect in one sentence, and the board publishes citations for the finalists who lost as well as the winners."
+  },
+  {
+    "funder": "Right Livelihood Foundation",
+    "records": 3,
+    "basis": "3 citations",
+    "winner_pattern": "Each citation is a single sentence beginning For that names a change in power or practice, not a body of research or a career."
+  },
+  {
+    "funder": "US National Science Foundation",
+    "records": 6,
+    "basis": "6 abstracts",
+    "winner_pattern": "Every abstract opens with a problem and then describes the method. None explains why this proposal was selected over the others reviewed."
+  },
+  {
+    "funder": "Bill & Melinda Gates Foundation",
+    "records": 4,
+    "basis": "4 purpose statements",
+    "winner_pattern": "All four read as a deliverable beginning To: to build, to create, to evaluate. None is a judgment about the grantee."
+  },
+  {
+    "funder": "John S. and James L. Knight Foundation",
+    "records": 5,
+    "basis": "5 announcements",
+    "winner_pattern": "Each describes the local project's effect rather than the organisation's record or capacity."
+  },
+  {
+    "funder": "William and Flora Hewlett Foundation",
+    "records": 4,
+    "basis": "4 database entries",
+    "winner_pattern": "Each pairs a short purpose line with a description of the grantee organisation. None explains why this grantee was chosen."
+  },
+  {
+    "funder": "Alfred P. Sloan Foundation",
+    "records": 3,
+    "basis": "3 database entries",
+    "winner_pattern": "All three describe a pathway outcome for students, such as entering graduate study, rather than the research itself."
+  },
+  {
+    "funder": "Wellcome Trust",
+    "records": 3,
+    "basis": "3 project summaries",
+    "winner_pattern": "Each is the grantholder's own summary and opens with a gap in knowledge or a burden of disease, not with the team's track record."
+  },
+  {
+    "funder": "European Commission (Horizon Europe)",
+    "records": 2,
+    "basis": "2 project objectives",
+    "winner_pattern": "Both objectives are written by the consortium, describe the problem and the work, and report no evaluation of the proposal."
+  },
+  {
+    "funder": "Infosys Science Foundation",
+    "records": 2,
+    "basis": "2 citations",
+    "winner_pattern": "Both citations name the specific result and are written in the foundation's voice: the prize is awarded to the laureate for a named contribution."
+  },
+  {
+    "funder": "International Mathematical Union",
+    "records": 2,
+    "basis": "2 citations",
+    "winner_pattern": "Both citations name the specific theorems or conjectures solved rather than the field or the person's standing."
+  },
+  {
+    "funder": "European Innovation Council (EIC Accelerator)",
+    "records": 2,
+    "basis": "2 company announcements",
+    "winner_pattern": "Each recipient gets a one-line description of the technology. No company's case is explained."
+  },
+  {
+    "funder": "Echoing Green",
+    "records": 2,
+    "basis": "2 fellow profiles",
+    "winner_pattern": "Both entries are the organisation's own overview. The selection panel's reasoning is not published."
+  },
+  {
+    "funder": "Biotechnology Industry Research Assistance Council (BIRAC), Government of India",
+    "records": 2,
+    "basis": "2 awardee lists",
+    "winner_pattern": "Both rounds publish applicant names and selection scores. Neither publishes a reason or an amount."
+  }
+]
