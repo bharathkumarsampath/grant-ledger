@@ -147,7 +147,7 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | William and Flora Hewlett Foundation | 4 | purpose_statement |
 | BIRAC, Government of India | 1 | none_published |
 
-The MacArthur block is the 2023 and 2022 classes, forty-five Fellows, each with the Foundation's own citation. The Coefficient Giving block mixes older pages that explain the decision with newer pages that only state the purpose, typed accordingly. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
+The MacArthur block is the 2023 and 2022 classes, forty-seven Fellows, each with the Foundation's own citation. The Coefficient Giving block mixes older pages that explain the decision with newer pages that only state the purpose, typed accordingly. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
 
 ## What this repo does not have
 
