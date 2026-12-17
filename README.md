@@ -4,7 +4,7 @@ Open funding programmes, each with the people and organisations that actually wo
 
 Most grant directories tell you where to apply. Almost none tell you who won last time, and fewer still tell you why the funder picked them. That second half is the part an applicant can learn from: the funder's own sentence about a past recipient is the closest thing to a statement of what it rewards.
 
-This repo is a data model, a rule, and a seed of records taken all the way through: funder, programme, award, recipient, amount, and the funder's words with a link to where they were published.
+This repo is a data model, a rule, and a corpus of records taken all the way through: funder, programme, award, recipient, amount, the funder's words with a link to where they were published, and whether a person can act on the programme.
 
 ```
 data/grants.json        92 records across 23 funders
@@ -138,6 +138,7 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 - `reason.type`: one of `selection_citation`, `funder_rationale`, `purpose_statement`, `project_abstract`, `none_published`.
 - `reason.is_funder_words`: true only when the quoted words are the funder's own about the award.
 - `reason.source_url`: where those words were published.
+- `route`: whether a person can act on this programme. `open_call`, `open_nomination` or `entry` records carry who may apply and how; `nomination` and `invitation_only` records say plainly that there is no application route. A citation with no route is still worth keeping, but the record must not pretend otherwise.
 - `sources[]`: every page used, and what it gave.
 - `last_verified`: the date the links were last read.
 
