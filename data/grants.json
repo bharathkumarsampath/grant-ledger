@@ -3420,5 +3420,185 @@
     ],
     "last_verified": "2026-12-17",
     "notes": ""
+  },
+  {
+    "id": "hewlett-2026-common-sense-media",
+    "funder": {
+      "name": "William and Flora Hewlett Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.hewlett.org/grants/"
+    },
+    "programme": {
+      "name": "Education",
+      "cycle": "2026",
+      "url": "https://www.hewlett.org/grants/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Common Sense Media",
+        "type": "nonprofit",
+        "location": "US"
+      }
+    ],
+    "award": {
+      "amount": 2000000,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-07-13",
+      "duration_months": 12,
+      "amount_note": "Grant amount as published in the grants database."
+    },
+    "purpose": "For the Youth AI Safety Institute, supporting an institute to evaluate youth-facing AI products.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "This grant supports an institute to evaluate youth-facing AI products.",
+      "is_funder_words": true,
+      "source_url": "https://www.hewlett.org/grants/"
+    },
+    "sources": [
+      {
+        "url": "https://www.hewlett.org/grants/",
+        "what": "Grants database entry: grantee, programme, purpose line, status, amount, term, date awarded, description"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Hewlett publishes a purpose line and a short description per grant, with exact amounts and terms, but no reasoning about the choice. The database has no per-grant URL."
+  },
+  {
+    "id": "hewlett-2026-fos-feminista",
+    "funder": {
+      "name": "William and Flora Hewlett Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.hewlett.org/grants/"
+    },
+    "programme": {
+      "name": "Gender Equity and Governance",
+      "cycle": "2026",
+      "url": "https://www.hewlett.org/grants/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Fòs Feminista",
+        "type": "nonprofit",
+        "location": "Global South"
+      }
+    ],
+    "award": {
+      "amount": 1500000,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-07-13",
+      "duration_months": 36,
+      "amount_note": "Grant amount as published in the grants database."
+    },
+    "purpose": "For support of partnerships with feminist and reproductive health and rights organizations in Africa.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "This grant supports Fòs Feminista's efforts to provide African partners with strategic accompaniment and funding while strengthening collaboration across African-led networks.",
+      "is_funder_words": true,
+      "source_url": "https://www.hewlett.org/grants/"
+    },
+    "sources": [
+      {
+        "url": "https://www.hewlett.org/grants/",
+        "what": "Grants database entry: grantee, programme, purpose line, status, amount, term, date awarded, description"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "hewlett-2026-rockefeller-philanthropy-advisors-trust-for-civic-life",
+    "funder": {
+      "name": "William and Flora Hewlett Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.hewlett.org/grants/"
+    },
+    "programme": {
+      "name": "U.S. Democracy",
+      "cycle": "2026",
+      "url": "https://www.hewlett.org/grants/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Rockefeller Philanthropy Advisors (Trust for Civic Life)",
+        "type": "nonprofit",
+        "location": "US"
+      }
+    ],
+    "award": {
+      "amount": 2000000,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-07-13",
+      "duration_months": 12,
+      "amount_note": "Grant amount as published in the grants database."
+    },
+    "purpose": "For the Trust for Civic Life, a sponsored project supporting local efforts to increase civic participation, engagement and trust.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "The Trust for Civic Life, a sponsored project of Rockefeller Philanthropy Advisors, supports local efforts to increase civic participation, engagement, and trust, and to foster collaboration among Americans, to deliver meaningful outcomes in rural regions, small towns, and urban centers.",
+      "is_funder_words": true,
+      "source_url": "https://www.hewlett.org/grants/"
+    },
+    "sources": [
+      {
+        "url": "https://www.hewlett.org/grants/",
+        "what": "Grants database entry: grantee, programme, purpose line, status, amount, term, date awarded, description"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "hewlett-2026-women-fund-tanzania",
+    "funder": {
+      "name": "William and Flora Hewlett Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.hewlett.org/grants/"
+    },
+    "programme": {
+      "name": "Gender Equity and Governance",
+      "cycle": "2026",
+      "url": "https://www.hewlett.org/grants/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "The Registered Trustees of Women Fund Tanzania",
+        "type": "nonprofit",
+        "location": "Tanzania"
+      }
+    ],
+    "award": {
+      "amount": 1500000,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-07-13",
+      "duration_months": 24,
+      "amount_note": "Grant amount as published in the grants database."
+    },
+    "purpose": "General operating support for a Tanzanian women's fund.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "Women Fund Tanzania Trust makes grants and cultivates strong partnerships with coalitions and movements at the local and national levels to help build a society where women can realize their full potential and engage fully in the transformation of their communities.",
+      "is_funder_words": true,
+      "source_url": "https://www.hewlett.org/grants/"
+    },
+    "sources": [
+      {
+        "url": "https://www.hewlett.org/grants/",
+        "what": "Grants database entry: grantee, programme, purpose line, status, amount, term, date awarded, description"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "General operating support, which is the hardest kind of grant for an applicant to learn from: the record can only say what the funder published."
   }
 ]
