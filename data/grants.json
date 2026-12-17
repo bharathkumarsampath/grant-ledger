@@ -46,7 +46,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The one-line citation is the Foundation's published statement of why this Fellow was chosen. The longer 'About Tonika's Work' section on the same page describes the work itself."
+    "notes": "The one-line citation is the Foundation's published statement of why this Fellow was chosen. The longer 'About Tonika's Work' section on the same page describes the work itself.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2025-jason-mclellan",
@@ -91,7 +99,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Second record from the same programme, to show that the citation is written per recipient and is not a programme blurb."
+    "notes": "Second record from the same programme, to show that the citation is written per recipient and is not a programme blurb.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "coefficient-giving-2018-david-manheim",
@@ -136,7 +152,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The clearest example of a funder stating its reason in its own words: the page separates what the grantee will do from why the grant was made."
+    "notes": "The clearest example of a funder stating its reason in its own words: the page separates what the grantee will do from why the grant was made.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "gates-2026-university-of-melbourne",
@@ -181,7 +205,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Gates publishes what the money is for, not why this grantee was chosen. The record is typed purpose_statement so nobody reads it as a selection rationale."
+    "notes": "Gates publishes what the money is for, not why this grantee was chosen. The record is typed purpose_statement so nobody reads it as a selection rationale.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://www.gatesfoundation.org/about/committed-grants",
+      "deadline": "",
+      "notes": "No application route is published on the grant record."
+    }
   },
   {
     "id": "gates-2026-monod-bio",
@@ -226,7 +258,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A company recipient, which is the case a founder-facing reader cares about."
+    "notes": "A company recipient, which is the case a founder-facing reader cares about.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://www.gatesfoundation.org/about/committed-grants",
+      "deadline": "",
+      "notes": "No application route is published on the grant record."
+    }
   },
   {
     "id": "wellcome-2026-thinking-on-our-feet",
@@ -281,7 +321,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The project summary is the applicants' description of the work, published by the funder. It is not Wellcome saying why it chose this team, so is_funder_words is false."
+    "notes": "The project summary is the applicants' description of the work, published by the funder. It is not Wellcome saying why it chose this team, so is_funder_words is false.",
+    "route": {
+      "type": "open_call",
+      "who": "Researchers apply to a Wellcome scheme.",
+      "how": "Apply through the scheme page.",
+      "url": "https://wellcome.org/research-funding/schemes",
+      "deadline": "Some schemes are rolling; the Early-Career Awards accept applications any time.",
+      "notes": ""
+    }
   },
   {
     "id": "nsf-2024-award-2413062",
@@ -330,7 +378,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "NSF publishes the abstract the applicant submitted and the amount, but not the review panel's reasons. Recorded as project_abstract."
+    "notes": "NSF publishes the abstract the applicant submitted and the amount, but not the review panel's reasons. Recorded as project_abstract.",
+    "route": {
+      "type": "open_call",
+      "who": "Researchers and institutions may submit proposals to an open solicitation.",
+      "how": "Submit a proposal to the programme solicitation named in the record.",
+      "url": "https://www.nsf.gov/funding/",
+      "deadline": "Varies by solicitation; many run annual windows.",
+      "notes": ""
+    }
   },
   {
     "id": "birac-big-24-medical-devices",
@@ -464,7 +520,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Included because it is the honest Indian case: recipients are published, amounts and reasons are not. The record keeps the recipients and says none_published rather than inventing a rationale."
+    "notes": "Included because it is the honest Indian case: recipients are published, amounts and reasons are not. The record keeps the recipients and says none_published rather than inventing a rationale.",
+    "route": {
+      "type": "open_call",
+      "who": "Young startups and entrepreneurs.",
+      "how": "Apply to the Biotechnology Ignition Grant call.",
+      "url": "https://birac.nic.in/big.php",
+      "deadline": "Per round.",
+      "notes": "BIG provides grant-in-aid of INR 50 lakh for 18 months."
+    }
   },
   {
     "id": "macarthur-fellows-2023-a-park-williams",
@@ -509,7 +573,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Oceanography, Atmospheric Sciences, and Meteorology. Age 42 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Oceanography, Atmospheric Sciences, and Meteorology. Age 42 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-ada-limon",
@@ -554,7 +626,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Poetry. Age 47 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Poetry. Age 47 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-amber-wutich",
@@ -599,7 +679,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Cultural Anthropology. Age 45 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Cultural Anthropology. Age 45 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-andrea-armstrong",
@@ -644,7 +732,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Legal Studies. Age 48 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Legal Studies. Age 48 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-carolyn-lazard",
@@ -689,7 +785,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 36 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 36 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-courtney-bryan",
@@ -734,7 +838,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 41 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 41 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-diana-greene-foster",
@@ -779,7 +891,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Health Policy. Age 52 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Health Policy. Age 52 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-dyani-white-hawk",
@@ -824,7 +944,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 2-D Visual Art. Age 46 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 2-D Visual Art. Age 46 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-e-tendayi-achiume",
@@ -869,7 +997,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Immigration. Age 41 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Immigration. Age 41 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-ian-bassin",
@@ -914,7 +1050,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil Society and Community Organizing. Age 47 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil Society and Community Organizing. Age 47 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-imani-perry",
@@ -959,7 +1103,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 51 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 51 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-jason-d-buenrostro",
@@ -1004,7 +1156,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Genetics and Molecular Biology. Age 35 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Genetics and Molecular Biology. Age 35 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-lester-mackey",
@@ -1049,7 +1209,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Computer Science and Electrical Engineering. Age 38 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Computer Science and Electrical Engineering. Age 38 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-linsey-marr",
@@ -1094,7 +1262,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil and Environmental Engineering. Age 48 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil and Environmental Engineering. Age 48 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-lucy-hutyra",
@@ -1139,7 +1315,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Plant Sciences and Forestry/Forest Science. Age 47 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Plant Sciences and Forestry/Forest Science. Age 47 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-manuel-munoz",
@@ -1184,7 +1368,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Fiction and Nonfiction Writing. Age 51 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Fiction and Nonfiction Writing. Age 51 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-maria-magdalena-campos-pons",
@@ -1229,7 +1421,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 2-D Visual Art. Age 64 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 2-D Visual Art. Age 64 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-patrick-makuakane",
@@ -1274,7 +1474,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Choreography and Dance. Age 62 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Choreography and Dance. Age 62 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-raven-chacon",
@@ -1319,7 +1527,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 45 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 45 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2023-rina-foygel-barber",
@@ -1364,7 +1580,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 40 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 40 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "coefficient-giving-2020-80000-hours",
@@ -1409,7 +1633,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Shows that a rationale can be about process and confidence as much as about the grantee: the amount came from a committee's aggregated judgment."
+    "notes": "Shows that a rationale can be about process and confidence as much as about the grantee: the amount came from a committee's aggregated judgment.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "coefficient-giving-2016-cisac-megan-palmer",
@@ -1454,7 +1686,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The reason names the fit between the person's research and the funder's goal, which is the sentence an applicant can learn from."
+    "notes": "The reason names the fit between the person's research and the funder's goal, which is the sentence an applicant can learn from.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "coefficient-giving-2017-genspace-diybio",
@@ -1504,7 +1744,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Two recipients on one decision, which is why recipients is a list."
+    "notes": "Two recipients on one decision, which is why recipients is a list.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "coefficient-giving-2016-cape-town-geomagnetics",
@@ -1554,7 +1802,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A candid reason: the funder rates the area medium priority and the proposal shovel-ready, which is more useful to an applicant than praise."
+    "notes": "A candid reason: the funder rates the area medium priority and the proposal shovel-ready, which is more useful to an applicant than praise.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "coefficient-giving-2020-future-of-humanity-institute",
@@ -1599,7 +1855,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Renewal logic in the funder's own words: prior support, then a committee-set figure."
+    "notes": "Renewal logic in the funder's own words: prior support, then a committee-set figure.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "coefficient-giving-2018-givewell",
@@ -1644,7 +1908,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A reason stated as an expected effect rather than a judgment of the grantee."
+    "notes": "A reason stated as an expected effect rather than a judgment of the grantee.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "coefficient-giving-2023-aiddata",
@@ -1689,7 +1961,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Newer Coefficient Giving pages are often this short: the amount and what the grantee does, with no published reasoning. Typed purpose_statement rather than dressed up as a reason."
+    "notes": "Newer Coefficient Giving pages are often this short: the amount and what the grantee does, with no published reasoning. Typed purpose_statement rather than dressed up as a reason.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "coefficient-giving-2024-global-challenges-project",
@@ -1734,7 +2014,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A renewal where the page states the purpose and the prior grant, but not why the renewal was approved."
+    "notes": "A renewal where the page states the purpose and the prior grant, but not why the renewal was approved.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://coefficientgiving.org/funds/",
+      "deadline": "",
+      "notes": "Most grants are made by invitation. Some come through open requests for proposals announced on the fund pages."
+    }
   },
   {
     "id": "macarthur-fellows-2022-amanda-williams",
@@ -1779,7 +2067,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 48 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 48 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-danna-freedman",
@@ -1824,7 +2120,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Chemistry. Age 41 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Chemistry. Age 41 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-emily-wang",
@@ -1869,7 +2173,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Public Health and Biomedical/Health Sciences. Age 47 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Public Health and Biomedical/Health Sciences. Age 47 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-ikue-mori",
@@ -1914,7 +2226,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 68 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 68 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-jenna-jambeck",
@@ -1959,7 +2279,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil and Environmental Engineering. Age 48 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil and Environmental Engineering. Age 48 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-jennifer-carlson",
@@ -2004,7 +2332,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Sociology. Age 40 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Sociology. Age 40 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-joseph-drew-lanham",
@@ -2049,7 +2385,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Conservation. Age 57 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Conservation. Age 57 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-june-huh",
@@ -2094,7 +2438,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 39 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 39 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-kiese-laymon",
@@ -2139,7 +2491,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Fiction and Nonfiction Writing. Age 48 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Fiction and Nonfiction Writing. Age 48 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-loretta-j-ross",
@@ -2184,7 +2544,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Health Policy. Age 69 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Health Policy. Age 69 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-martha-gonzalez",
@@ -2229,7 +2597,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Musicology and Ethnomusicology. Age 50 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Musicology and Ethnomusicology. Age 50 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-melanie-matchett-wood",
@@ -2274,7 +2650,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 41 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 41 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-monica-kim",
@@ -2319,7 +2703,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 44 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 44 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-moriba-jah",
@@ -2364,7 +2756,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Aerospace Engineering. Age 51 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Aerospace Engineering. Age 51 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-p-gabrielle-foreman",
@@ -2409,7 +2809,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 58 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 58 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-paul-chan",
@@ -2454,7 +2862,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 49 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 49 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-priti-krishtel",
@@ -2499,7 +2915,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Privacy and Intellectual Property. Age 44 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Privacy and Intellectual Property. Age 44 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-reuben-jonathan-miller",
@@ -2544,7 +2968,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Sociology. Age 46 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Sociology. Age 46 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-robin-wall-kimmerer",
@@ -2589,7 +3021,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Plant Sciences and Forestry/Forest Science. Age 69 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Plant Sciences and Forestry/Forest Science. Age 69 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-sky-hopinka",
@@ -2634,7 +3074,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Moving Image. Age 38 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Moving Image. Age 38 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-steven-prohira",
@@ -2679,7 +3127,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Physics. Age 35 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Physics. Age 35 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-steven-ruggles",
@@ -2724,7 +3180,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 67 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 67 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-tavares-strachan",
@@ -2769,7 +3233,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 42 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 42 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-tomeka-reid",
@@ -2814,7 +3286,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 44 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 44 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "macarthur-fellows-2022-yejin-choi",
@@ -2859,7 +3339,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Computer Science and Electrical Engineering. Age 45 at the time of the award."
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Computer Science and Electrical Engineering. Age 45 at the time of the award.",
+    "route": {
+      "type": "nomination",
+      "who": "Individuals cannot apply. Fellows must be nominated by people in the Foundation's changing pool of invited external nominators.",
+      "how": "No public route: applications and unsolicited nominations are not accepted.",
+      "url": "https://www.macfound.org/programs/awards/fellows/faq",
+      "deadline": "Annual class, announced each autumn.",
+      "notes": ""
+    }
   },
   {
     "id": "gates-2026-ethiopia-agricultural-transformation-institute",
@@ -2904,7 +3392,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A government recipient in Africa, which is the case a founder building for public systems would want to see."
+    "notes": "A government recipient in Africa, which is the case a founder building for public systems would want to see.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://www.gatesfoundation.org/about/committed-grants",
+      "deadline": "",
+      "notes": "No application route is published on the grant record."
+    }
   },
   {
     "id": "gates-2026-blue-lake-biotechnology",
@@ -2949,7 +3445,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A company receiving a near-$5m product development grant, which is the founder-facing shape of Gates money."
+    "notes": "A company receiving a near-$5m product development grant, which is the founder-facing shape of Gates money.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://www.gatesfoundation.org/about/committed-grants",
+      "deadline": "",
+      "notes": "No application route is published on the grant record."
+    }
   },
   {
     "id": "nsf-2026-award-2615594",
@@ -2998,7 +3502,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "PI Anton Suvorov. The abstract is the applicant's, not the review panel's reasoning, so it is typed project_abstract."
+    "notes": "PI Anton Suvorov. The abstract is the applicant's, not the review panel's reasoning, so it is typed project_abstract.",
+    "route": {
+      "type": "open_call",
+      "who": "Researchers and institutions may submit proposals to an open solicitation.",
+      "how": "Submit a proposal to the programme solicitation named in the record.",
+      "url": "https://www.nsf.gov/funding/",
+      "deadline": "Varies by solicitation; many run annual windows.",
+      "notes": ""
+    }
   },
   {
     "id": "nsf-2026-award-2633627",
@@ -3047,7 +3559,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "PI Youn Jue Bae. A CAREER award, which is the early-career faculty track."
+    "notes": "PI Youn Jue Bae. A CAREER award, which is the early-career faculty track.",
+    "route": {
+      "type": "open_call",
+      "who": "Researchers and institutions may submit proposals to an open solicitation.",
+      "how": "Submit a proposal to the programme solicitation named in the record.",
+      "url": "https://www.nsf.gov/funding/",
+      "deadline": "Varies by solicitation; many run annual windows.",
+      "notes": ""
+    }
   },
   {
     "id": "nsf-2026-award-2535052",
@@ -3096,7 +3616,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "PI Paul Lukacs. An institutional capacity award rather than a single project, which is why the abstract reads like a programme rule."
+    "notes": "PI Paul Lukacs. An institutional capacity award rather than a single project, which is why the abstract reads like a programme rule.",
+    "route": {
+      "type": "open_call",
+      "who": "Researchers and institutions may submit proposals to an open solicitation.",
+      "how": "Submit a proposal to the programme solicitation named in the record.",
+      "url": "https://www.nsf.gov/funding/",
+      "deadline": "Varies by solicitation; many run annual windows.",
+      "notes": ""
+    }
   },
   {
     "id": "cordis-2023-athena",
@@ -3145,7 +3673,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The objective is the consortium's own description, published by the Commission, so it is typed project_abstract. CORDIS publishes every participant and its share of the money, which is why recipients can be read straight off the record."
+    "notes": "The objective is the consortium's own description, published by the Commission, so it is typed project_abstract. CORDIS publishes every participant and its share of the money, which is why recipients can be read straight off the record.",
+    "route": {
+      "type": "open_call",
+      "who": "Consortia of eligible organisations apply to a published call.",
+      "how": "Submit a proposal to the call named in the programme field.",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
+      "deadline": "Set per call.",
+      "notes": ""
+    }
   },
   {
     "id": "cordis-2025-youthdecide-2040",
@@ -3194,7 +3730,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Second EU record to show that CORDIS carries the money per participant, not only a total."
+    "notes": "Second EU record to show that CORDIS carries the money per participant, not only a total.",
+    "route": {
+      "type": "open_call",
+      "who": "Consortia of eligible organisations apply to a published call.",
+      "how": "Submit a proposal to the call named in the programme field.",
+      "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home",
+      "deadline": "Set per call.",
+      "notes": ""
+    }
   },
   {
     "id": "sloan-2026-north-carolina-at-economics-pathway",
@@ -3239,7 +3783,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Sloan publishes a one-line description per grant and no reasoning. The database has no per-grant URL, so the source is the database page."
+    "notes": "Sloan publishes a one-line description per grant and no reasoning. The database has no per-grant URL, so the source is the database page.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://sloan.org/grants-database",
+      "deadline": "",
+      "notes": "No application route is published on the grants database entry."
+    }
   },
   {
     "id": "sloan-2026-bethune-cookman-stem-pathway",
@@ -3284,7 +3836,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": ""
+    "notes": "",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://sloan.org/grants-database",
+      "deadline": "",
+      "notes": "No application route is published on the grants database entry."
+    }
   },
   {
     "id": "sloan-2026-st-edwards-research-mentoring",
@@ -3329,7 +3889,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": ""
+    "notes": "",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://sloan.org/grants-database",
+      "deadline": "",
+      "notes": "No application route is published on the grants database entry."
+    }
   },
   {
     "id": "knight-2025-school-of-arts-and-culture-la-placita",
@@ -3374,7 +3942,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Knight announces grants in news articles rather than a grants database. The stated commitment is about the place, not about why this grantee was chosen, so it is typed purpose_statement."
+    "notes": "Knight announces grants in news articles rather than a grants database. The stated commitment is about the place, not about why this grantee was chosen, so it is typed purpose_statement.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://knightfoundation.org/",
+      "deadline": "",
+      "notes": "Knight also runs open calls and challenges; these two grants were announced without an application route."
+    }
   },
   {
     "id": "knight-2026-springboard-for-the-arts-creative-cities",
@@ -3419,7 +3995,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": ""
+    "notes": "",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://knightfoundation.org/",
+      "deadline": "",
+      "notes": "Knight also runs open calls and challenges; these two grants were announced without an application route."
+    }
   },
   {
     "id": "hewlett-2026-common-sense-media",
@@ -3464,7 +4048,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Hewlett publishes a purpose line and a short description per grant, with exact amounts and terms, but no reasoning about the choice. The database has no per-grant URL."
+    "notes": "Hewlett publishes a purpose line and a short description per grant, with exact amounts and terms, but no reasoning about the choice. The database has no per-grant URL.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://www.hewlett.org/grants/",
+      "deadline": "",
+      "notes": "No application route is published on the grants database entry."
+    }
   },
   {
     "id": "hewlett-2026-fos-feminista",
@@ -3509,7 +4101,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": ""
+    "notes": "",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://www.hewlett.org/grants/",
+      "deadline": "",
+      "notes": "No application route is published on the grants database entry."
+    }
   },
   {
     "id": "hewlett-2026-rockefeller-philanthropy-advisors-trust-for-civic-life",
@@ -3554,7 +4154,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": ""
+    "notes": "",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://www.hewlett.org/grants/",
+      "deadline": "",
+      "notes": "No application route is published on the grants database entry."
+    }
   },
   {
     "id": "hewlett-2026-women-fund-tanzania",
@@ -3599,7 +4207,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "General operating support, which is the hardest kind of grant for an applicant to learn from: the record can only say what the funder published."
+    "notes": "General operating support, which is the hardest kind of grant for an applicant to learn from: the record can only say what the funder published.",
+    "route": {
+      "type": "invitation_only",
+      "who": "",
+      "how": "",
+      "url": "https://www.hewlett.org/grants/",
+      "deadline": "",
+      "notes": "No application route is published on the grants database entry."
+    }
   },
   {
     "id": "nobel-2023-physics-attosecond-pulses",
@@ -3654,7 +4270,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A prize citation is the purest form of a stated reason: one sentence, written by the awarding committee, saying what the work was recognised for. Three recipients share one citation, which is why recipients is a list."
+    "notes": "A prize citation is the purest form of a stated reason: one sentence, written by the awarding committee, saying what the work was recognised for. Three recipients share one citation, which is why recipients is a list.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.nobelprize.org/",
+      "deadline": "",
+      "notes": "Laureates are nominated by invited nominators; no application route."
+    }
   },
   {
     "id": "pritzker-2024-riken-yamamoto",
@@ -3703,7 +4327,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The jury citation is published in part on the laureate page; the ellipsis is the page's own."
+    "notes": "The jury citation is published in part on the laureate page; the ellipsis is the page's own.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.pritzkerprize.com/",
+      "deadline": "",
+      "notes": "Laureates are selected by a jury; no application route."
+    }
   },
   {
     "id": "infosys-2026-riddhipratim-basu",
@@ -3748,7 +4380,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "An Indian prize with a written citation per laureate, which is the closest Indian equivalent to the MacArthur citation."
+    "notes": "An Indian prize with a written citation per laureate, which is the closest Indian equivalent to the MacArthur citation.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.infosysprize.org/",
+      "deadline": "",
+      "notes": "Laureates are chosen by a jury; the laureate page publishes no application route."
+    }
   },
   {
     "id": "infosys-2025-sushant-sachdeva",
@@ -3793,7 +4433,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Second Indian citation, to show the prize is awarded across fields with a written reason each time."
+    "notes": "Second Indian citation, to show the prize is awarded across fields with a written reason each time.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.infosysprize.org/",
+      "deadline": "",
+      "notes": "Laureates are chosen by a jury; the laureate page publishes no application route."
+    }
   },
   {
     "id": "turing-2025-charles-bennett",
@@ -3842,7 +4490,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The citation is written in the plural and is shared with Gilles Brassard; the record lists the laureate whose page was read."
+    "notes": "The citation is written in the plural and is shared with Gilles Brassard; the record lists the laureate whose page was read.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://awards.acm.org/turing",
+      "deadline": "",
+      "notes": "No application route is published on the laureate page."
+    }
   },
   {
     "id": "right-livelihood-2026-timnit-gebru",
@@ -3887,7 +4543,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A Swedish prize with a one-sentence citation per laureate, awarded to an AI researcher, which is the case a founder in AI can read directly."
+    "notes": "A Swedish prize with a one-sentence citation per laureate, awarded to an AI researcher, which is the case a founder in AI can read directly.",
+    "route": {
+      "type": "open_nomination",
+      "who": "Anyone may nominate a change-maker.",
+      "how": "Submit a nomination through the award's nomination page.",
+      "url": "https://rightlivelihood.org/nominate/",
+      "deadline": "Annual. Nominations for the 2027 award close 24 January 2027.",
+      "notes": ""
+    }
   },
   {
     "id": "fields-2022-hugo-duminil-copin",
@@ -3932,7 +4596,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Four medals are awarded at each congress, each with its own citation on the same page."
+    "notes": "Four medals are awarded at each congress, each with its own citation on the same page.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.mathunion.org/imu-awards/fields-medal",
+      "deadline": "",
+      "notes": "Medals are awarded by the IMU at the International Congress of Mathematicians; there is no application route."
+    }
   },
   {
     "id": "fields-2022-june-huh",
@@ -3977,7 +4649,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": ""
+    "notes": "",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.mathunion.org/imu-awards/fields-medal",
+      "deadline": "",
+      "notes": "Medals are awarded by the IMU at the International Congress of Mathematicians; there is no application route."
+    }
   },
   {
     "id": "abel-2024-michel-talagrand",
@@ -4022,7 +4702,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": ""
+    "notes": "",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://abelprize.no/",
+      "deadline": "",
+      "notes": "No application route is published on the laureate page."
+    }
   },
   {
     "id": "pulitzer-2024-public-service-propublica",
@@ -4067,7 +4755,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The Pulitzer board publishes a citation for every winner and every finalist, which makes it a rare source of reasons for work that was shortlisted but did not win."
+    "notes": "The Pulitzer board publishes a citation for every winner and every finalist, which makes it a rare source of reasons for work that was shortlisted but did not win.",
+    "route": {
+      "type": "entry",
+      "who": "Entries are submitted in 23 categories across journalism, books, drama and music.",
+      "how": "Submit an entry following the prize's How to Enter guidelines.",
+      "url": "https://www.pulitzer.org/page/how-enter",
+      "deadline": "Annual. The board meets twice a year and prizes are announced in spring.",
+      "notes": ""
+    }
   },
   {
     "id": "kyoto-2011-rashid-sunyaev",
@@ -4112,7 +4808,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The Kyoto Prize states what was recognised as an 'achievement digest' heading rather than a sentence. It is the foundation's own wording, so it is typed selection_citation, but it reads differently from a Nobel or MacArthur citation."
+    "notes": "The Kyoto Prize states what was recognised as an 'achievement digest' heading rather than a sentence. It is the foundation's own wording, so it is typed selection_citation, but it reads differently from a Nobel or MacArthur citation.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.kyotoprize.org/en/",
+      "deadline": "",
+      "notes": "No application route is published on the laureate page."
+    }
   },
   {
     "id": "holberg-2025-gayatri-spivak",
@@ -4161,7 +4865,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The committee publishes a separate citation PDF, which is the fullest form of a written reason I have seen for a humanities prize."
+    "notes": "The committee publishes a separate citation PDF, which is the fullest form of a written reason I have seen for a humanities prize.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://holbergprize.org/",
+      "deadline": "",
+      "notes": "No application route is published on the announcement."
+    }
   },
   {
     "id": "balzan-2024-john-braithwaite",
@@ -4206,7 +4918,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "Balzan publishes both a citation and a longer laudatio per prizewinner."
+    "notes": "Balzan publishes both a citation and a longer laudatio per prizewinner.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.balzan.org/en",
+      "deadline": "",
+      "notes": "No application route is published on the prizewinner page."
+    }
   },
   {
     "id": "wolf-2023-chuan-he",
@@ -4251,7 +4971,15 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "The page also carries the co-laureate's citation; the record lists the laureate whose citation is quoted."
+    "notes": "The page also carries the co-laureate's citation; the record lists the laureate whose citation is quoted.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://wolffund.org.il/",
+      "deadline": "",
+      "notes": "No application route is published on the laureate page."
+    }
   },
   {
     "id": "shaw-2026-candes-de-lellis",
@@ -4301,6 +5029,14 @@
       }
     ],
     "last_verified": "2026-12-17",
-    "notes": "A Hong Kong prize with a citation shared by two laureates, awarded in equal shares."
+    "notes": "A Hong Kong prize with a citation shared by two laureates, awarded in equal shares.",
+    "route": {
+      "type": "nomination",
+      "who": "",
+      "how": "",
+      "url": "https://www.shawprize.org/en",
+      "deadline": "",
+      "notes": "No application route is published on the contribution page."
+    }
   }
 ]
