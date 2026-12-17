@@ -5757,5 +5757,270 @@
     ],
     "last_verified": "2026-12-17",
     "notes": ""
+  },
+  {
+    "id": "pulitzer-2025-public-service-propublica",
+    "funder": {
+      "name": "Columbia University (Pulitzer Prizes)",
+      "country": "US",
+      "type": "prize body",
+      "awards_index": "https://www.pulitzer.org/prize-winners-by-year"
+    },
+    "programme": {
+      "name": "Pulitzer Prize for Public Service",
+      "cycle": "2025",
+      "url": "https://www.pulitzer.org/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "ProPublica",
+        "type": "nonprofit",
+        "location": "New York, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025-05",
+      "duration_months": null,
+      "amount_note": "The winners page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For reporting on pregnant women who died after doctors delayed urgently needed care for fear of violating vague legal exceptions.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For urgent reporting by Kavitha Surana, Lizzie Presser, Cassandra Jaramillo and Stacy Kranitz about pregnant women who died after doctors delayed urgently needed care for fear of violating vague life of the mother exceptions in states with strict abortion laws.",
+      "is_funder_words": true,
+      "source_url": "https://www.pulitzer.org/prize-winners-by-year/2025"
+    },
+    "route": {
+      "type": "entry",
+      "who": "Entries are submitted in 23 categories across journalism, books, drama and music.",
+      "how": "Submit an entry following the prize's How to Enter guidelines.",
+      "url": "https://www.pulitzer.org/page/how-enter",
+      "deadline": "Annual. Prizes are announced in spring.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://www.pulitzer.org/prize-winners-by-year/2025",
+        "what": "Winners page: each winner's citation, with finalists and their citations"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The citation names the four reporters, which is unusual among the prize records and useful: it shows who on a team carried the work."
+  },
+  {
+    "id": "pulitzer-2025-breaking-news-washington-post",
+    "funder": {
+      "name": "Columbia University (Pulitzer Prizes)",
+      "country": "US",
+      "type": "prize body",
+      "awards_index": "https://www.pulitzer.org/prize-winners-by-year"
+    },
+    "programme": {
+      "name": "Pulitzer Prize for Breaking News Reporting",
+      "cycle": "2025",
+      "url": "https://www.pulitzer.org/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "The Washington Post",
+        "type": "company",
+        "location": "Washington, DC, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025-05",
+      "duration_months": null,
+      "amount_note": "The winners page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For coverage of the July 2024 attempt to assassinate a presidential candidate, combining police reporting with audio and visual forensics.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For urgent and illuminating coverage of the July 13 attempt to assassinate then-presidential candidate Donald Trump, including detailed story-telling and sharp analysis that coupled traditional police reporting with audio and visual forensics.",
+      "is_funder_words": true,
+      "source_url": "https://www.pulitzer.org/prize-winners-by-year/2025"
+    },
+    "route": {
+      "type": "entry",
+      "who": "Entries are submitted in 23 categories across journalism, books, drama and music.",
+      "how": "Submit an entry following the prize's How to Enter guidelines.",
+      "url": "https://www.pulitzer.org/page/how-enter",
+      "deadline": "Annual. Prizes are announced in spring.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://www.pulitzer.org/prize-winners-by-year/2025",
+        "what": "Winners page: the citation and the finalists"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "pulitzer-2025-investigative-reporting-reuters",
+    "funder": {
+      "name": "Columbia University (Pulitzer Prizes)",
+      "country": "US",
+      "type": "prize body",
+      "awards_index": "https://www.pulitzer.org/prize-winners-by-year"
+    },
+    "programme": {
+      "name": "Pulitzer Prize for Investigative Reporting",
+      "cycle": "2025",
+      "url": "https://www.pulitzer.org/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Reuters",
+        "type": "company",
+        "location": "Global"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025-05",
+      "duration_months": null,
+      "amount_note": "The winners page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For an exposé of lax regulation that makes fentanyl inexpensive and widely available in the United States.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For a boldly reported expose of lax regulation in the U.S. and abroad that makes fentanyl, one of the world's deadliest drugs, inexpensive and widely available to users in the United States.",
+      "is_funder_words": true,
+      "source_url": "https://www.pulitzer.org/prize-winners-by-year/2025"
+    },
+    "route": {
+      "type": "entry",
+      "who": "Entries are submitted in 23 categories across journalism, books, drama and music.",
+      "how": "Submit an entry following the prize's How to Enter guidelines.",
+      "url": "https://www.pulitzer.org/page/how-enter",
+      "deadline": "Annual. Prizes are announced in spring.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://www.pulitzer.org/prize-winners-by-year/2025",
+        "what": "Winners page: the citation and the finalists"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "right-livelihood-2026-georgian-young-lawyers-association",
+    "funder": {
+      "name": "Right Livelihood Foundation",
+      "country": "SE",
+      "type": "prize body",
+      "awards_index": "https://rightlivelihood.org/the-change-makers/find-a-laureate/"
+    },
+    "programme": {
+      "name": "Right Livelihood Award",
+      "cycle": "2026",
+      "url": "https://rightlivelihood.org/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Georgian Young Lawyers' Association",
+        "type": "nonprofit",
+        "location": "Tbilisi, Georgia"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "SEK",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "The laureate page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For building and safeguarding Georgian democracy and sustaining civic power under an autocratic crackdown.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For building and safeguarding Georgian democracy and sustaining civic power in the face of an autocratic crackdown.",
+      "is_funder_words": true,
+      "source_url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/georgian-young-lawyers-association/"
+    },
+    "route": {
+      "type": "open_nomination",
+      "who": "Anyone may nominate a change-maker.",
+      "how": "Submit a nomination through the award's nomination page.",
+      "url": "https://rightlivelihood.org/nominate/",
+      "deadline": "Annual. Nominations for the 2027 award close 24 January 2027.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/georgian-young-lawyers-association/",
+        "what": "Laureate page: the citation and a profile of the organisation"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "right-livelihood-2026-rural-womens-assembly",
+    "funder": {
+      "name": "Right Livelihood Foundation",
+      "country": "SE",
+      "type": "prize body",
+      "awards_index": "https://rightlivelihood.org/the-change-makers/find-a-laureate/"
+    },
+    "programme": {
+      "name": "Right Livelihood Award",
+      "cycle": "2026",
+      "url": "https://rightlivelihood.org/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Rural Women's Assembly",
+        "type": "nonprofit",
+        "location": "Cape Town, South Africa"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "SEK",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "The laureate page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For organising rural women across Southern Africa into a united force defending land, seed and bodily autonomy.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For organising rural women across Southern Africa into a united force defending land, seed and bodily autonomy against corporate and patriarchal dispossession.",
+      "is_funder_words": true,
+      "source_url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/rural-womens-assembly/"
+    },
+    "route": {
+      "type": "open_nomination",
+      "who": "Anyone may nominate a change-maker.",
+      "how": "Submit a nomination through the award's nomination page.",
+      "url": "https://rightlivelihood.org/nominate/",
+      "deadline": "Annual. Nominations for the 2027 award close 24 January 2027.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/rural-womens-assembly/",
+        "what": "Laureate page: the citation and a profile of the organisation"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
   }
 ]
