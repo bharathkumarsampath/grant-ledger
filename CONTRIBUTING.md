@@ -36,3 +36,9 @@ A funder that publishes only names is still worth a record if it is the honest s
 - Awards you cannot open a source page for.
 - Reasons assembled from a funder's strategy page, a news article, or an interview about a different grant.
 - Amounts converted between currencies without saying so.
+
+## Funders that publish a database rather than pages
+
+Some funders publish one searchable database instead of a page per grant: Sloan, Hewlett, Packard, Candid. There is no stable per-grant URL to cite.
+
+Add the record anyway, set `reason.source_url` to the database page, and say in `notes` that the database has no per-grant link and what the entry gave (grantee, amount, term, one-line description). Do not invent a detail page URL from a pattern.
