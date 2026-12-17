@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a seed of records taken all the way through: funder, programme, award, recipient, amount, and the funder's words with a link to where they were published.
 
 ```
-data/grants.json        77 records across 10 funders
+data/grants.json        83 records across 15 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -80,6 +80,15 @@ Not all three joined together, and no repo carries the reasons as a field. Two o
 
 The nearest thing to all three in one place is Coefficient Giving's own archive: one funder, reasons included, no open calls. No aggregator joins reasons to programmes and recipients, which is the gap this repo is built around.
 
+### Where the reason actually lives
+
+The pattern across fifteen funders: a written reason comes from bodies that must justify a decision in public, and almost nowhere else.
+
+- **Prize citations.** A prize exists to say what was recognised. Nobel, Pritzker, Turing, Infosys and Right Livelihood each publish one sentence, written by the committee, naming what the work was for. That sentence is the reason.
+- **Fellowship citations.** MacArthur writes a citation per Fellow, in the same shape as a prize citation.
+- **Grant writeups.** Coefficient Giving's older grant pages explain the decision in a paragraph, including what the funder was uncertain about.
+- **Everything else.** Foundations with grants databases publish a purpose line or the grantee's own abstract. Those records are in the repo and typed honestly, but they are not the scarce thing.
+
 ## The landscape
 
 `Reason` below means a published statement of why this recipient was chosen, not a description of the grant.
@@ -140,11 +149,16 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | Coefficient Giving (formerly Open Philanthropy) | 9 | funder_rationale, purpose_statement |
 | Bill & Melinda Gates Foundation | 4 | purpose_statement |
 | US National Science Foundation | 4 | project_abstract |
+| William and Flora Hewlett Foundation | 4 | purpose_statement |
 | Alfred P. Sloan Foundation | 3 | purpose_statement |
 | European Commission (Horizon Europe, via CORDIS) | 2 | project_abstract |
 | John S. and James L. Knight Foundation | 2 | purpose_statement |
+| Infosys Science Foundation (India) | 2 | selection_citation |
+| Nobel Foundation | 1 | selection_citation |
+| Hyatt Foundation (Pritzker Architecture Prize) | 1 | selection_citation |
+| ACM (Turing Award) | 1 | selection_citation |
+| Right Livelihood Foundation | 1 | selection_citation |
 | Wellcome Trust | 1 | project_abstract |
-| William and Flora Hewlett Foundation | 4 | purpose_statement |
 | BIRAC, Government of India | 1 | none_published |
 
 The MacArthur block is the 2023 and 2022 classes, forty-seven Fellows, each with the Foundation's own citation. The Coefficient Giving block mixes older pages that explain the decision with newer pages that only state the purpose, typed accordingly. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
