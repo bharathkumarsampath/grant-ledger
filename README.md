@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a corpus of records taken all the way through: funder, programme, award, recipient, amount, the funder's words with a link to where they were published, and whether a person can act on the programme.
 
 ```
-data/grants.json        92 records across 23 funders
+data/grants.json        97 records across 23 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -89,6 +89,18 @@ The pattern across fifteen funders: a written reason comes from bodies that must
 - **Grant writeups.** Coefficient Giving's older grant pages explain the decision in a paragraph, including what the funder was uncertain about.
 - **Everything else.** Foundations with grants databases publish a purpose line or the grantee's own abstract. Those records are in the repo and typed honestly, but they are not the scarce thing.
 
+## Routes, not just reasons
+
+A citation with no way in is a museum piece. Every record carries a `route`, and the counts are the honest measure of how much of this repo a person can act on:
+
+| Route | Records | What it means |
+| --- | --- | --- |
+| open_call | 13 | anyone eligible may apply |
+| open_nomination | 1 | anyone may nominate |
+| entry | 1 | a submission route with published rules |
+| nomination | 60 | laureates are nominated by invited people |
+| invitation_only | 22 | grants are made by invitation |
+
 ## The landscape
 
 `Reason` below means a published statement of why this recipient was chosen, not a description of the grant.
@@ -149,7 +161,7 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | MacArthur Foundation (Fellows) | 47 | selection_citation |
 | Coefficient Giving (formerly Open Philanthropy) | 9 | funder_rationale, purpose_statement |
 | Bill & Melinda Gates Foundation | 4 | purpose_statement |
-| US National Science Foundation | 4 | project_abstract |
+| US National Science Foundation | 6 | project_abstract |
 | William and Flora Hewlett Foundation | 4 | purpose_statement |
 | Alfred P. Sloan Foundation | 3 | purpose_statement |
 | European Commission (Horizon Europe, via CORDIS) | 2 | project_abstract |
@@ -167,8 +179,8 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | Wolf Foundation | 1 | selection_citation |
 | Shaw Prize Foundation | 1 | selection_citation |
 | Right Livelihood Foundation | 1 | selection_citation |
-| Wellcome Trust | 1 | project_abstract |
-| BIRAC, Government of India | 1 | none_published |
+| Wellcome Trust | 3 | project_abstract |
+| BIRAC, Government of India | 2 | none_published |
 
 The MacArthur block is the 2023 and 2022 classes, forty-seven Fellows, each with the Foundation's own citation. The Coefficient Giving block mixes older pages that explain the decision with newer pages that only state the purpose, typed accordingly. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
 
