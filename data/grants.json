@@ -3600,5 +3600,293 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "General operating support, which is the hardest kind of grant for an applicant to learn from: the record can only say what the funder published."
+  },
+  {
+    "id": "nobel-2023-physics-attosecond-pulses",
+    "funder": {
+      "name": "Nobel Foundation (Royal Swedish Academy of Sciences)",
+      "country": "SE",
+      "type": "prize body",
+      "awards_index": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes/"
+    },
+    "programme": {
+      "name": "Nobel Prize in Physics",
+      "cycle": "2023",
+      "url": "https://www.nobelprize.org/prizes/physics/2023/summary/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Pierre Agostini",
+        "type": "individual",
+        "location": "France/US"
+      },
+      {
+        "name": "Ferenc Krausz",
+        "type": "individual",
+        "location": "Hungary/Austria"
+      },
+      {
+        "name": "Anne L'Huillier",
+        "type": "individual",
+        "location": "France/Sweden"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "SEK",
+      "year": 2023,
+      "date": "2023-10-03",
+      "duration_months": null,
+      "amount_note": "The summary page states each laureate's prize share (1/3) but not the total sum, so the amount is recorded as null."
+    },
+    "purpose": "For experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "for experimental methods that generate attosecond pulses of light for the study of electron dynamics in matter",
+      "is_funder_words": true,
+      "source_url": "https://www.nobelprize.org/prizes/physics/2023/summary/"
+    },
+    "sources": [
+      {
+        "url": "https://www.nobelprize.org/prizes/physics/2023/summary/",
+        "what": "Prize summary: the award citation, the three laureates and their prize shares"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A prize citation is the purest form of a stated reason: one sentence, written by the awarding committee, saying what the work was recognised for. Three recipients share one citation, which is why recipients is a list."
+  },
+  {
+    "id": "pritzker-2024-riken-yamamoto",
+    "funder": {
+      "name": "Hyatt Foundation (Pritzker Architecture Prize)",
+      "country": "US",
+      "type": "prize body",
+      "awards_index": "https://www.pritzkerprize.com/laureates"
+    },
+    "programme": {
+      "name": "Pritzker Architecture Prize",
+      "cycle": "2024",
+      "url": "https://www.pritzkerprize.com/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Riken Yamamoto",
+        "type": "individual",
+        "location": "Yokohama, Japan"
+      }
+    ],
+    "award": {
+      "amount": 100000,
+      "currency": "USD",
+      "year": 2024,
+      "date": "2024-03-05",
+      "duration_months": null,
+      "amount_note": "The prize consists of $100,000 and a bronze medallion, as stated on the prize's about page."
+    },
+    "purpose": "For creating awareness in the community of the responsibility of social demand, and for reminding us that in architecture, as in democracy, spaces must be created by the resolve of the people.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "for creating awareness in the community in what is the responsibility of the social demand, for questioning the discipline of architecture to calibrate each individual architectural response, and above all for reminding us that in architecture, as in democracy, spaces must be created by the resolve of the people",
+      "is_funder_words": true,
+      "source_url": "https://www.pritzkerprize.com/laureates/riken-yamamoto"
+    },
+    "sources": [
+      {
+        "url": "https://www.pritzkerprize.com/laureates/riken-yamamoto",
+        "what": "Laureate page: the 2024 jury citation, biography, and announcement"
+      },
+      {
+        "url": "https://www.pritzkerprize.com/about",
+        "what": "About page: the award consists of $100,000 and a bronze medallion"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The jury citation is published in part on the laureate page; the ellipsis is the page's own."
+  },
+  {
+    "id": "infosys-2026-riddhipratim-basu",
+    "funder": {
+      "name": "Infosys Science Foundation",
+      "country": "IN",
+      "type": "prize body",
+      "awards_index": "https://www.infosysprize.org/laureates.html"
+    },
+    "programme": {
+      "name": "Infosys Prize, Mathematical Sciences",
+      "cycle": "2026",
+      "url": "https://www.infosysprize.org/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Riddhipratim Basu",
+        "type": "individual",
+        "location": "ICTS-TIFR, Bengaluru, India"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "INR",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "The laureate page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For outstanding contributions to probability theory and statistical physics.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "The Infosys Prize 2026 for Mathematical Sciences is awarded to Prof. Riddhipratim Basu for outstanding contributions to probability theory and statistical physics. His work resolved the slow-bond problem and established large deviations asymptotics.",
+      "is_funder_words": true,
+      "source_url": "https://www.infosysprize.org/laureates/2026/riddhipratim-basu.html"
+    },
+    "sources": [
+      {
+        "url": "https://www.infosysprize.org/laureates/2026/riddhipratim-basu.html",
+        "what": "Laureate page: the award citation, scope and impact of the work, jury citation section"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "An Indian prize with a written citation per laureate, which is the closest Indian equivalent to the MacArthur citation."
+  },
+  {
+    "id": "infosys-2025-sushant-sachdeva",
+    "funder": {
+      "name": "Infosys Science Foundation",
+      "country": "IN",
+      "type": "prize body",
+      "awards_index": "https://www.infosysprize.org/laureates.html"
+    },
+    "programme": {
+      "name": "Infosys Prize, Engineering and Computer Science",
+      "cycle": "2025",
+      "url": "https://www.infosysprize.org/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Sushant Sachdeva",
+        "type": "individual",
+        "location": "University of Toronto, Canada"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "INR",
+      "year": 2025,
+      "date": "2025",
+      "duration_months": null,
+      "amount_note": "The laureate page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For deep insights into mathematical optimization and the resolution of longstanding open questions in algorithmic theory.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "The Infosys Prize 2025 in Engineering and Computer Science is awarded to Prof. Sushant Sachdeva for his deep insights into mathematical optimization and the resolution of longstanding open questions in algorithmic theory.",
+      "is_funder_words": true,
+      "source_url": "https://www.infosysprize.org/laureates/2025/sushant-sachdeva.html"
+    },
+    "sources": [
+      {
+        "url": "https://www.infosysprize.org/laureates/2025/sushant-sachdeva.html",
+        "what": "Laureate page: the award citation and a description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Second Indian citation, to show the prize is awarded across fields with a written reason each time."
+  },
+  {
+    "id": "turing-2025-charles-bennett",
+    "funder": {
+      "name": "Association for Computing Machinery",
+      "country": "US",
+      "type": "professional body",
+      "awards_index": "https://awards.acm.org/turing/award-recipients"
+    },
+    "programme": {
+      "name": "ACM A.M. Turing Award",
+      "cycle": "2025",
+      "url": "https://awards.acm.org/turing",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Charles Henry Bennett",
+        "type": "individual",
+        "location": "United States"
+      }
+    ],
+    "award": {
+      "amount": 1000000,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025",
+      "duration_months": null,
+      "amount_note": "The award carries a $1,000,000 prize, funded by Google, as stated on the award's about page."
+    },
+    "purpose": "For their essential role in igniting and shaping the quantum revolution in computer science and in information and communications technology.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For their essential role in igniting and shaping the quantum revolution in computer science and in information and communications technology.",
+      "is_funder_words": true,
+      "source_url": "https://amturing.acm.org/award_winners/bennett_1202470.cfm"
+    },
+    "sources": [
+      {
+        "url": "https://amturing.acm.org/award_winners/bennett_1202470.cfm",
+        "what": "Laureate page: the citation and the year"
+      },
+      {
+        "url": "https://awards.acm.org/turing",
+        "what": "About page: the award carries a $1,000,000 prize"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The citation is written in the plural and is shared with Gilles Brassard; the record lists the laureate whose page was read."
+  },
+  {
+    "id": "right-livelihood-2026-timnit-gebru",
+    "funder": {
+      "name": "Right Livelihood Foundation",
+      "country": "SE",
+      "type": "prize body",
+      "awards_index": "https://rightlivelihood.org/the-change-makers/find-a-laureate/"
+    },
+    "programme": {
+      "name": "Right Livelihood Award",
+      "cycle": "2026",
+      "url": "https://rightlivelihood.org/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Timnit Gebru",
+        "type": "individual",
+        "location": "United States"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "SEK",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "The laureate page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For challenging concentrated power in artificial intelligence and pioneering digital technology rooted in justice, lived experience and human agency.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For challenging concentrated power in artificial intelligence and pioneering digital technology rooted in justice, lived experience and human agency.",
+      "is_funder_words": true,
+      "source_url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/timnit-gebru/"
+    },
+    "sources": [
+      {
+        "url": "https://rightlivelihood.org/the-change-makers/find-a-laureate/timnit-gebru/",
+        "what": "Laureate page: the award citation and a profile of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A Swedish prize with a one-sentence citation per laureate, awarded to an AI researcher, which is the case a founder in AI can read directly."
   }
 ]
