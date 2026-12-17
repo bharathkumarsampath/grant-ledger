@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a seed of records taken all the way through: funder, programme, award, recipient, amount, and the funder's words with a link to where they were published.
 
 ```
-data/grants.json        8 records across 6 funders
+data/grants.json        28 records across 6 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -134,18 +134,16 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 
 ## What is seeded
 
-| Record | Funder | Recipient | Amount | Reason type |
-| --- | --- | --- | --- | --- |
-| macarthur-fellows-2025-tonika-lewis-johnson | MacArthur | Tonika Lewis Johnson | $800,000 | selection_citation |
-| macarthur-fellows-2025-jason-mclellan | MacArthur | Jason McLellan | $800,000 | selection_citation |
-| coefficient-giving-2018-david-manheim | Coefficient Giving | David Manheim | $65,308 | funder_rationale |
-| gates-2026-university-of-melbourne | Gates Foundation | University of Melbourne | $10,242,217 | purpose_statement |
-| gates-2026-monod-bio | Gates Foundation | Monod Bio, Inc. | $3,353,869 | purpose_statement |
-| wellcome-2026-thinking-on-our-feet | Wellcome | 3 grantholders | not published | project_abstract |
-| nsf-2024-award-2413062 | NSF | UCLA | $987,566 | project_abstract |
-| birac-big-24-medical-devices | BIRAC (India) | 18 applicants | not published | none_published |
+| Funder | Records | Reason types |
+| --- | --- | --- |
+| MacArthur Foundation (Fellows) | 22 | selection_citation |
+| Bill & Melinda Gates Foundation | 2 | purpose_statement |
+| Coefficient Giving (formerly Open Philanthropy) | 1 | funder_rationale |
+| Wellcome Trust | 1 | project_abstract |
+| US National Science Foundation | 1 | project_abstract |
+| BIRAC, Government of India | 1 | none_published |
 
-Two MacArthur records exist to show the citation is written per person. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
+The MacArthur block is the 2023 class, twenty Fellows, each with the Foundation's own citation. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
 
 ## What this repo does not have
 
