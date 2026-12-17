@@ -5541,5 +5541,221 @@
     ],
     "last_verified": "2026-12-17",
     "notes": ""
+  },
+  {
+    "id": "eic-2026-amatera-biosciences",
+    "funder": {
+      "name": "European Innovation Council (EIC Accelerator)",
+      "country": "EU",
+      "type": "government body",
+      "awards_index": "https://eic.ec.europa.eu/eic-funded-projects_en"
+    },
+    "programme": {
+      "name": "EIC Accelerator, June 2026 round",
+      "cycle": "2026",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Amatera Biosciences",
+        "type": "company",
+        "location": "France"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "EUR",
+      "year": 2026,
+      "date": "2026-06-15",
+      "duration_months": null,
+      "amount_note": "The announcement gives a total of EUR 90 million in grants across 38 companies but not the individual amounts."
+    },
+    "purpose": "Accelerating crop genetics with the first automated platform for single cell regeneration and early screening.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "accelerating crop genetics with the first automated platform for single cell regeneration and early screening",
+      "is_funder_words": true,
+      "source_url": "https://eic.ec.europa.eu/news/38-start-ups-and-smes-secure-eic-support-latest-round-eic-accelerator-2026-06-15_en"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Start-ups and SMEs, including individuals intending to launch an SME; small mid-caps may apply for equity only.",
+      "how": "Apply to the EIC Accelerator: short proposal, then full application and interview.",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+      "deadline": "Several cut-offs through the year.",
+      "notes": "Grant, blended finance or equity depending on the company."
+    },
+    "sources": [
+      {
+        "url": "https://eic.ec.europa.eu/news/38-start-ups-and-smes-secure-eic-support-latest-round-eic-accelerator-2026-06-15_en",
+        "what": "Results announcement: the 38 companies, example projects, total grant funding"
+      },
+      {
+        "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+        "what": "Programme page: who can apply, what you get"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A company-facing open call with published recipients, which is the founder case rather than the academic one."
+  },
+  {
+    "id": "eic-2026-btry",
+    "funder": {
+      "name": "European Innovation Council (EIC Accelerator)",
+      "country": "EU",
+      "type": "government body",
+      "awards_index": "https://eic.ec.europa.eu/eic-funded-projects_en"
+    },
+    "programme": {
+      "name": "EIC Accelerator, June 2026 round",
+      "cycle": "2026",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "BTRY",
+        "type": "company",
+        "location": "Switzerland"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "EUR",
+      "year": 2026,
+      "date": "2026-06-15",
+      "duration_months": null,
+      "amount_note": "The announcement gives a total of EUR 90 million in grants across 38 companies but not the individual amounts."
+    },
+    "purpose": "Industrialising an energy-dense solid-state battery that can be charged in one minute.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "industrialising an energy-dense solid-state battery that can be charged in one minute",
+      "is_funder_words": true,
+      "source_url": "https://eic.ec.europa.eu/news/38-start-ups-and-smes-secure-eic-support-latest-round-eic-accelerator-2026-06-15_en"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Start-ups and SMEs, including individuals intending to launch an SME.",
+      "how": "Apply to the EIC Accelerator: short proposal, then full application and interview.",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en",
+      "deadline": "Several cut-offs through the year.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://eic.ec.europa.eu/news/38-start-ups-and-smes-secure-eic-support-latest-round-eic-accelerator-2026-06-15_en",
+        "what": "Results announcement: the 38 companies and example projects"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "echoing-green-2025-avriel-epps",
+    "funder": {
+      "name": "Echoing Green",
+      "country": "US",
+      "type": "fellowship programme",
+      "awards_index": "https://fellows.echoinggreen.org/"
+    },
+    "programme": {
+      "name": "Echoing Green Fellowship (Global)",
+      "cycle": "2025",
+      "url": "https://echoinggreen.org/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Avriel Epps (AI4Abolition)",
+        "type": "individual",
+        "location": "US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025",
+      "duration_months": null,
+      "amount_note": "The fellow page does not state the fellowship amount, so it is recorded as null."
+    },
+    "purpose": "Mobilising BIPOC communities to use artificial intelligence for transformative justice, through AI literacy and open-source community-led tools.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "AI4Abolition mobilizes BIPOC communities to harness artificial intelligence (AI) for transformative justice by equipping them with necessary knowledge and tools.",
+      "is_funder_words": false,
+      "source_url": "https://fellows.echoinggreen.org/fellow/avriel-epps/"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Social entrepreneurs, applying with an organisation.",
+      "how": "Apply during the annual Echoing Green fellowship application window.",
+      "url": "https://echoinggreen.org/",
+      "deadline": "Annual application cycle.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://fellows.echoinggreen.org/fellow/avriel-epps/",
+        "what": "Fellow page: organisation, fellowship year, and the organisation's own overview"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The description is the organisation's own, so is_funder_words is false. The open route is the reason the record is here: a founder can apply for the next cohort."
+  },
+  {
+    "id": "echoing-green-2025-jahnavi-rao",
+    "funder": {
+      "name": "Echoing Green",
+      "country": "US",
+      "type": "fellowship programme",
+      "awards_index": "https://fellows.echoinggreen.org/"
+    },
+    "programme": {
+      "name": "Echoing Green Fellowship (Global)",
+      "cycle": "2025",
+      "url": "https://echoinggreen.org/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Jahnavi Rao (New Voters)",
+        "type": "individual",
+        "location": "US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025",
+      "duration_months": null,
+      "amount_note": "The fellow page does not state the fellowship amount, so it is recorded as null."
+    },
+    "purpose": "Fostering civic participation among US high school students through student-led voter registration drives backed by research.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Foster civic participation among high school students in the U.S. by conducting student-led voter registration drives backed by co-developed frameworks and research-driven strategies.",
+      "is_funder_words": false,
+      "source_url": "https://fellows.echoinggreen.org/fellow/jahnavi-rao/"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Social entrepreneurs, applying with an organisation.",
+      "how": "Apply during the annual Echoing Green fellowship application window.",
+      "url": "https://echoinggreen.org/",
+      "deadline": "Annual application cycle.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://fellows.echoinggreen.org/fellow/jahnavi-rao/",
+        "what": "Fellow page: organisation, fellowship year, and the organisation's own overview"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
   }
 ]
