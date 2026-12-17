@@ -3888,5 +3888,230 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "A Swedish prize with a one-sentence citation per laureate, awarded to an AI researcher, which is the case a founder in AI can read directly."
+  },
+  {
+    "id": "fields-2022-hugo-duminil-copin",
+    "funder": {
+      "name": "International Mathematical Union",
+      "country": "GLOBAL",
+      "type": "professional body",
+      "awards_index": "https://www.mathunion.org/imu-awards/fields-medal"
+    },
+    "programme": {
+      "name": "Fields Medal",
+      "cycle": "2022",
+      "url": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2022",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Hugo Duminil-Copin",
+        "type": "individual",
+        "location": "Institut des Hautes Etudes Scientifiques, France"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "CAD",
+      "year": 2022,
+      "date": "2022-07-05",
+      "duration_months": null,
+      "amount_note": "The medal page states that medals and cash prizes are funded by a trust but not the sum, so the amount is recorded as null."
+    },
+    "purpose": "For solving longstanding problems in the probabilistic theory of phase transitions in statistical physics, especially in dimensions three and four.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For solving longstanding problems in the probabilistic theory of phase transitions in statistical physics, especially in dimensions three and four.",
+      "is_funder_words": true,
+      "source_url": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2022"
+    },
+    "sources": [
+      {
+        "url": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2022",
+        "what": "Medal page: a citation per medalist plus laudatio and CV links"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Four medals are awarded at each congress, each with its own citation on the same page."
+  },
+  {
+    "id": "fields-2022-june-huh",
+    "funder": {
+      "name": "International Mathematical Union",
+      "country": "GLOBAL",
+      "type": "professional body",
+      "awards_index": "https://www.mathunion.org/imu-awards/fields-medal"
+    },
+    "programme": {
+      "name": "Fields Medal",
+      "cycle": "2022",
+      "url": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2022",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "June Huh",
+        "type": "individual",
+        "location": "Princeton University, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "CAD",
+      "year": 2022,
+      "date": "2022-07-05",
+      "duration_months": null,
+      "amount_note": "The medal page states that medals and cash prizes are funded by a trust but not the sum, so the amount is recorded as null."
+    },
+    "purpose": "For bringing the ideas of Hodge theory to combinatorics.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For bringing the ideas of Hodge theory to combinatorics, the proof of the Dowling-Wilson conjecture for geometric lattices, the proof of the Heron-Rota-Welsh conjecture for matroids, the development of the theory of Lorentzian polynomials, and the proof of the strong Mason conjecture.",
+      "is_funder_words": true,
+      "source_url": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2022"
+    },
+    "sources": [
+      {
+        "url": "https://www.mathunion.org/imu-awards/fields-medal/fields-medals-2022",
+        "what": "Medal page: a citation per medalist"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "abel-2024-michel-talagrand",
+    "funder": {
+      "name": "Norwegian Academy of Science and Letters (Abel Prize)",
+      "country": "NO",
+      "type": "prize body",
+      "awards_index": "https://abelprize.no/abel-prize-laureates"
+    },
+    "programme": {
+      "name": "Abel Prize",
+      "cycle": "2024",
+      "url": "https://abelprize.no/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Michel Talagrand",
+        "type": "individual",
+        "location": "CNRS, Paris, France"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "NOK",
+      "year": 2024,
+      "date": "2024-03-20",
+      "duration_months": null,
+      "amount_note": "The laureate page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For groundbreaking contributions to probability theory and functional analysis, with outstanding applications in mathematical physics and statistics.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "for his groundbreaking contributions to probability theory and functional analysis, with outstanding applications in mathematical physics and statistics.",
+      "is_funder_words": true,
+      "source_url": "https://abelprize.no/abel-prize-laureates/2024"
+    },
+    "sources": [
+      {
+        "url": "https://abelprize.no/abel-prize-laureates/2024",
+        "what": "Laureate page: the citation, affiliation and portrait"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "pulitzer-2024-public-service-propublica",
+    "funder": {
+      "name": "Columbia University (Pulitzer Prizes)",
+      "country": "US",
+      "type": "prize body",
+      "awards_index": "https://www.pulitzer.org/prize-winners-by-year"
+    },
+    "programme": {
+      "name": "Pulitzer Prize for Public Service",
+      "cycle": "2024",
+      "url": "https://www.pulitzer.org/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "ProPublica",
+        "type": "nonprofit",
+        "location": "New York, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2024,
+      "date": "2024-05-06",
+      "duration_months": null,
+      "amount_note": "The winners page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For reporting that pierced the secrecy surrounding the Supreme Court and its relationships with politically influential donors.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Groundbreaking and ambitious reporting that pierced the thick wall of secrecy surrounding the Supreme Court to reveal how a small group of politically influential billionaires wooed justices with lavish gifts and travel, pushing the Court to adopt its first code of conduct.",
+      "is_funder_words": true,
+      "source_url": "https://www.pulitzer.org/prize-winners-by-year/2024"
+    },
+    "sources": [
+      {
+        "url": "https://www.pulitzer.org/prize-winners-by-year/2024",
+        "what": "Winners page: each winner's citation, with finalists and their citations"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The Pulitzer board publishes a citation for every winner and every finalist, which makes it a rare source of reasons for work that was shortlisted but did not win."
+  },
+  {
+    "id": "kyoto-2011-rashid-sunyaev",
+    "funder": {
+      "name": "Inamori Foundation (Kyoto Prize)",
+      "country": "JP",
+      "type": "prize body",
+      "awards_index": "https://www.kyotoprize.org/en/laureates/"
+    },
+    "programme": {
+      "name": "Kyoto Prize in Basic Sciences",
+      "cycle": "2011",
+      "url": "https://www.kyotoprize.org/en/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Rashid Alievich Sunyaev",
+        "type": "individual",
+        "location": "Max Planck Institute for Astrophysics, Germany"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "JPY",
+      "year": 2011,
+      "date": "2011-11-11",
+      "duration_months": null,
+      "amount_note": "The laureate page does not state the cash amount, so it is recorded as null."
+    },
+    "purpose": "For the proposal of the theory of fluctuations in the cosmic microwave background radiation and contributions to high-energy astronomy.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Proposal of the Theory of Fluctuations in the Cosmic Microwave Background Radiation to Explore the Expanding Universe, and Outstanding Contribution to High-Energy Astronomy",
+      "is_funder_words": true,
+      "source_url": "https://www.kyotoprize.org/en/laureates/rashid-alievich-sunyaev/"
+    },
+    "sources": [
+      {
+        "url": "https://www.kyotoprize.org/en/laureates/rashid-alievich-sunyaev/",
+        "what": "Laureate page: the achievement digest title used as the citation, plus the commemorative lecture and workshop titles"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The Kyoto Prize states what was recognised as an 'achievement digest' heading rather than a sentence. It is the foundation's own wording, so it is typed selection_citation, but it reads differently from a Nobel or MacArthur citation."
   }
 ]
