@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a seed of records taken all the way through: funder, programme, award, recipient, amount, and the funder's words with a link to where they were published.
 
 ```
-data/grants.json        83 records across 15 funders
+data/grants.json        88 records across 19 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -84,7 +84,7 @@ The nearest thing to all three in one place is Coefficient Giving's own archive:
 
 The pattern across fifteen funders: a written reason comes from bodies that must justify a decision in public, and almost nowhere else.
 
-- **Prize citations.** A prize exists to say what was recognised. Nobel, Pritzker, Turing, Infosys and Right Livelihood each publish one sentence, written by the committee, naming what the work was for. That sentence is the reason.
+- **Prize citations.** A prize exists to say what was recognised. Nobel, Pritzker, Turing, Infosys, Right Livelihood, the Fields Medal, the Abel Prize, the Pulitzer Prizes and the Kyoto Prize each publish a citation per laureate, written by the committee, naming what the work was for. That sentence is the reason. The Pulitzer even publishes citations for finalists who did not win.
 - **Fellowship citations.** MacArthur writes a citation per Fellow, in the same shape as a prize citation.
 - **Grant writeups.** Coefficient Giving's older grant pages explain the decision in a paragraph, including what the funder was uncertain about.
 - **Everything else.** Foundations with grants databases publish a purpose line or the grantee's own abstract. Those records are in the repo and typed honestly, but they are not the scarce thing.
@@ -154,9 +154,13 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | European Commission (Horizon Europe, via CORDIS) | 2 | project_abstract |
 | John S. and James L. Knight Foundation | 2 | purpose_statement |
 | Infosys Science Foundation (India) | 2 | selection_citation |
+| International Mathematical Union (Fields Medal) | 2 | selection_citation |
 | Nobel Foundation | 1 | selection_citation |
+| Norwegian Academy of Science and Letters (Abel Prize) | 1 | selection_citation |
 | Hyatt Foundation (Pritzker Architecture Prize) | 1 | selection_citation |
 | ACM (Turing Award) | 1 | selection_citation |
+| Columbia University (Pulitzer Prizes) | 1 | selection_citation |
+| Inamori Foundation (Kyoto Prize) | 1 | selection_citation |
 | Right Livelihood Foundation | 1 | selection_citation |
 | Wellcome Trust | 1 | project_abstract |
 | BIRAC, Government of India | 1 | none_published |
