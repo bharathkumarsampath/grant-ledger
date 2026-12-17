@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Grant record",
+  "description": "One award, its recipients, and what the funder said about it. Every reason must trace to a URL the funder published.",
+  "type": "object",
+  "required": ["id", "funder", "programme", "recipients", "award", "purpose", "reason", "sources", "last_verified"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "funder": {
+      "type": "object",
+      "required": ["name", "country", "type", "awards_index"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "country": { "type": "string", "description": "ISO 3166-1 alpha-2, or GLOBAL" },
+        "type": { "type": "string" },
+        "awards_index": { "type": "string", "format": "uri" }
+      }
+    },
+    "programme": {
+      "type": "object",
+      "required": ["name", "url", "open_calls"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string" },
+        "cycle": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
+        "open_calls": { "type": "boolean" }
+      }
+    },
+    "recipients": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "type"],
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "enum": ["individual", "company", "university", "nonprofit", "government", "consortium", "other"] },
+          "location": { "type": "string" }
+        }
+      }
+    },
+    "award": {
+      "type": "object",
+      "required": ["amount", "currency", "year", "amount_note"],
+      "additionalProperties": false,
+      "properties": {
+        "amount": { "type": ["number", "null"], "minimum": 0 },
+        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+        "year": { "type": "integer" },
+        "date": { "type": ["string", "null"] },
+        "duration_months": { "type": ["integer", "null"] },
+        "amount_note": { "type": "string" }
+      }
+    },
+    "purpose": { "type": "string", "description": "What the money is for, in plain terms." },
+    "reason": {
+      "type": "object",
+      "required": ["type", "text", "is_funder_words", "source_url"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": ["selection_citation", "funder_rationale", "purpose_statement", "project_abstract", "none_published"],
+          "description": "selection_citation: the funder's statement of why this recipient was chosen. funder_rationale: the funder's longer writeup of the decision. purpose_statement: what the money is for, not why this recipient. project_abstract: the recipient's own description of the work. none_published: the funder publishes the award but no reason."
+        },
+        "text": { "type": "string" },
+        "is_funder_words": { "type": "boolean", "description": "True only when the quoted words are the funder's own about the award." },
+        "source_url": { "type": "string", "format": "uri" }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["url", "what"],
+        "additionalProperties": false,
+        "properties": {
+          "url": { "type": "string", "format": "uri" },
+          "what": { "type": "string" }
+        }
+      }
+    },
+    "last_verified": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "notes": { "type": "string" }
+  }
+}
