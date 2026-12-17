@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a corpus of records taken all the way through: funder, programme, award, recipient, amount, the funder's words with a link to where they were published, and whether a person can act on the programme.
 
 ```
-data/grants.json        100 records across 23 funders
+data/grants.json        104 records across 25 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -95,7 +95,7 @@ A citation with no way in is a museum piece. Every record carries a `route`, and
 
 | Route | Records | What it means |
 | --- | --- | --- |
-| open_call | 16 | anyone eligible may apply |
+| open_call | 20 | anyone eligible may apply |
 | open_nomination | 1 | anyone may nominate |
 | entry | 1 | a submission route with published rules |
 | nomination | 60 | laureates are nominated by invited people |
@@ -180,6 +180,8 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | Shaw Prize Foundation | 1 | selection_citation |
 | Right Livelihood Foundation | 1 | selection_citation |
 | Wellcome Trust | 3 | project_abstract |
+| European Innovation Council (EIC Accelerator) | 2 | purpose_statement |
+| Echoing Green | 2 | project_abstract |
 | BIRAC, Government of India | 2 | none_published |
 
 The MacArthur block is the 2023 and 2022 classes, forty-seven Fellows, each with the Foundation's own citation. The Coefficient Giving block mixes older pages that explain the decision with newer pages that only state the purpose, typed accordingly. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
