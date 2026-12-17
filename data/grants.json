@@ -3097,5 +3097,328 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "PI Paul Lukacs. An institutional capacity award rather than a single project, which is why the abstract reads like a programme rule."
+  },
+  {
+    "id": "cordis-2023-athena",
+    "funder": {
+      "name": "European Commission (Horizon Europe)",
+      "country": "EU",
+      "type": "government body",
+      "awards_index": "https://cordis.europa.eu/projects"
+    },
+    "programme": {
+      "name": "Horizon Europe, HORIZON-CL2-2023-DEMOCRACY-01",
+      "cycle": "2023",
+      "url": "https://cordis.europa.eu/projects",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Trinity College Dublin",
+        "type": "university",
+        "location": "Dublin, Ireland"
+      }
+    ],
+    "award": {
+      "amount": 3099035,
+      "currency": "EUR",
+      "year": 2023,
+      "date": "2023-11-01",
+      "duration_months": 42,
+      "amount_note": "Maximum EU contribution for the project; the consortium has 18 participants. Coordinator listed as recipient."
+    },
+    "purpose": "To examine manifestations of foreign information manipulation and interference and help Europe defend against them.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "ATHENA will contribute to Europe's defence against foreign information manipulation and interference (FIMI). It will examine at least 30 manifestations of FIMI in case studies, including the tactics, techniques and procedures (TTP) used by attackers.",
+      "is_funder_words": false,
+      "source_url": "https://cordis.europa.eu/project/id/101132686"
+    },
+    "sources": [
+      {
+        "url": "https://cordis.europa.eu/project/id/101132686",
+        "what": "CORDIS project record: objective, EU contribution, dates, participants and coordinator"
+      },
+      {
+        "url": "https://cordis.europa.eu/project/id/101132686?format=json",
+        "what": "Machine-readable project record"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The objective is the consortium's own description, published by the Commission, so it is typed project_abstract. CORDIS publishes every participant and its share of the money, which is why recipients can be read straight off the record."
+  },
+  {
+    "id": "cordis-2025-youthdecide-2040",
+    "funder": {
+      "name": "European Commission (Horizon Europe)",
+      "country": "EU",
+      "type": "government body",
+      "awards_index": "https://cordis.europa.eu/projects"
+    },
+    "programme": {
+      "name": "Horizon Europe",
+      "cycle": "2025",
+      "url": "https://cordis.europa.eu/projects",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "AIT Austrian Institute of Technology",
+        "type": "research institute",
+        "location": "Vienna, Austria"
+      }
+    ],
+    "award": {
+      "amount": 3939826.75,
+      "currency": "EUR",
+      "year": 2025,
+      "date": "2025-01-01",
+      "duration_months": 36,
+      "amount_note": "Maximum EU contribution for the project. Coordinator listed as recipient."
+    },
+    "purpose": "To support European democracy by re-imagining how people are equipped and included in democratic governance.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Democracies in Europe have demonstrated resilience and modernisation in the face of various social and technological challenges. Democracy in the age of the Anthropocene will necessitate radical shifts in values, power relations and modes of governance, while also being built on the present, in all its diversity, paradox and insufficiency.",
+      "is_funder_words": false,
+      "source_url": "https://cordis.europa.eu/project/id/101177438"
+    },
+    "sources": [
+      {
+        "url": "https://cordis.europa.eu/project/id/101177438",
+        "what": "CORDIS project record: objective, EU contribution, dates, participants and coordinator"
+      },
+      {
+        "url": "https://cordis.europa.eu/project/id/101177438?format=json",
+        "what": "Machine-readable project record"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Second EU record to show that CORDIS carries the money per participant, not only a total."
+  },
+  {
+    "id": "sloan-2026-north-carolina-at-economics-pathway",
+    "funder": {
+      "name": "Alfred P. Sloan Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://sloan.org/grants-database"
+    },
+    "programme": {
+      "name": "Higher Education",
+      "cycle": "2026",
+      "url": "https://sloan.org/grants-database",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "North Carolina A&T State University",
+        "type": "university",
+        "location": "Greensboro, North Carolina, US"
+      }
+    ],
+    "award": {
+      "amount": 69382,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "Grant amount as published in the grants database."
+    },
+    "purpose": "To plan a graduate pathway in economics between North Carolina A&T State University and The Pennsylvania State University.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "To plan a graduate pathway in economics between North Carolina A&T State University and The Pennsylvania State University",
+      "is_funder_words": true,
+      "source_url": "https://sloan.org/grants-database"
+    },
+    "sources": [
+      {
+        "url": "https://sloan.org/grants-database",
+        "what": "Grants Database: grantee, amount, city, year, one-line description, program, investigator"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Sloan publishes a one-line description per grant and no reasoning. The database has no per-grant URL, so the source is the database page."
+  },
+  {
+    "id": "sloan-2026-bethune-cookman-stem-pathway",
+    "funder": {
+      "name": "Alfred P. Sloan Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://sloan.org/grants-database"
+    },
+    "programme": {
+      "name": "Higher Education",
+      "cycle": "2026",
+      "url": "https://sloan.org/grants-database",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Bethune-Cookman University",
+        "type": "university",
+        "location": "Daytona Beach, Florida, US"
+      }
+    ],
+    "award": {
+      "amount": 249557,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "Grant amount as published in the grants database."
+    },
+    "purpose": "To increase the number of Bethune-Cookman University students entering STEM graduate study through a partnership with the University of Central Florida.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "To increase the number of Bethune-Cookman University students entering STEM graduate study through a partnership with the University of Central Florida",
+      "is_funder_words": true,
+      "source_url": "https://sloan.org/grants-database"
+    },
+    "sources": [
+      {
+        "url": "https://sloan.org/grants-database",
+        "what": "Grants Database: grantee, amount, city, year, one-line description, program, investigator"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "sloan-2026-st-edwards-research-mentoring",
+    "funder": {
+      "name": "Alfred P. Sloan Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://sloan.org/grants-database"
+    },
+    "programme": {
+      "name": "Higher Education",
+      "cycle": "2026",
+      "url": "https://sloan.org/grants-database",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "St. Edward's University",
+        "type": "university",
+        "location": "Austin, Texas, US"
+      }
+    ],
+    "award": {
+      "amount": 249889,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "Grant amount as published in the grants database."
+    },
+    "purpose": "To create a paid summer research and peer mentoring program that opens pathways for St. Edward's University students into Texas State University STEM graduate programs.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "To create a paid summer research and peer mentoring program that opens pathways for St. Edward's University students into Texas State University STEM graduate programs",
+      "is_funder_words": true,
+      "source_url": "https://sloan.org/grants-database"
+    },
+    "sources": [
+      {
+        "url": "https://sloan.org/grants-database",
+        "what": "Grants Database: grantee, amount, city, year, one-line description, program, investigator"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
+  },
+  {
+    "id": "knight-2025-school-of-arts-and-culture-la-placita",
+    "funder": {
+      "name": "John S. and James L. Knight Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://knightfoundation.org/"
+    },
+    "programme": {
+      "name": "Community and place-based investment, San José",
+      "cycle": "2025",
+      "url": "https://knightfoundation.org/programs/community-impact/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "School of Arts and Culture at the Mexican Heritage Plaza",
+        "type": "nonprofit",
+        "location": "San José, California, US"
+      }
+    ],
+    "award": {
+      "amount": 6000000,
+      "currency": "USD",
+      "year": 2025,
+      "date": "2025-09-25",
+      "duration_months": null,
+      "amount_note": "Announced as an investment of over $6 million; no exact figure is published in the announcement, so the record uses $6,000,000 and this note."
+    },
+    "purpose": "To support La Placita, a community development project in East San José led by the School of Arts and Culture.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "The foundation's commitment reflects a broader effort to correct historic inequities and build lasting cultural and economic power in communities too often overlooked.",
+      "is_funder_words": true,
+      "source_url": "https://knightfoundation.org/articles/news/knight-foundation-invests-over-6-million-in-east-san-jose-with-historic-grant-for-la-placita-at-mexican-heritage-plaza/"
+    },
+    "sources": [
+      {
+        "url": "https://knightfoundation.org/articles/news/knight-foundation-invests-over-6-million-in-east-san-jose-with-historic-grant-for-la-placita-at-mexican-heritage-plaza/",
+        "what": "Announcement: amount, recipient, project, and the foundation's stated commitment"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Knight announces grants in news articles rather than a grants database. The stated commitment is about the place, not about why this grantee was chosen, so it is typed purpose_statement."
+  },
+  {
+    "id": "knight-2026-springboard-for-the-arts-creative-cities",
+    "funder": {
+      "name": "John S. and James L. Knight Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://knightfoundation.org/"
+    },
+    "programme": {
+      "name": "Creative Cities Initiative",
+      "cycle": "2026",
+      "url": "https://knightfoundation.org/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Springboard for the Arts",
+        "type": "nonprofit",
+        "location": "Saint Paul, Minnesota, US"
+      }
+    ],
+    "award": {
+      "amount": 3500000,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-05-19",
+      "duration_months": null,
+      "amount_note": "Announced as $3.5 million."
+    },
+    "purpose": "To launch the Creative Cities Initiative, embedding artists at the heart of civic life.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "Knight Foundation and Springboard for the Arts partner to connect communities through shared learning and locally driven arts strategies",
+      "is_funder_words": true,
+      "source_url": "https://knightfoundation.org/articles/news/creative-cities-initiative-launches-with-3-5-million/"
+    },
+    "sources": [
+      {
+        "url": "https://knightfoundation.org/articles/news/creative-cities-initiative-launches-with-3-5-million/",
+        "what": "Announcement: amount, partner, programme description, and a profile of the grantee"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": ""
   }
 ]
