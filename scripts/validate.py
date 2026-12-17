@@ -14,9 +14,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REQUIRED = ["id", "funder", "programme", "recipients", "award", "purpose", "reason", "sources", "last_verified"]
+REQUIRED = ["id", "funder", "programme", "recipients", "award", "purpose", "reason", "route", "sources", "last_verified"]
 REASON_TYPES = {"selection_citation", "funder_rationale", "purpose_statement", "project_abstract", "none_published"}
 FUNDER_WORDS = {"selection_citation", "funder_rationale", "purpose_statement"}
+ROUTE_TYPES = {"open_call", "open_nomination", "entry", "nomination", "invitation_only", "none"}
+ACTIONABLE = {"open_call", "open_nomination", "entry"}
 
 
 def check(rec, ids):
@@ -52,6 +54,16 @@ def check(rec, ids):
             errs.append(f"{rtype} must be flagged as the funder's words")
         if rtype == "project_abstract" and reason.get("is_funder_words") is not False:
             errs.append("project_abstract is the recipient's words: is_funder_words must be false")
+    route = rec.get("route") or {}
+    rtype_route = route.get("type")
+    if rtype_route not in ROUTE_TYPES:
+        errs.append(f"unknown route.type: {rtype_route}")
+    if not str(route.get("url", "")).startswith("http"):
+        errs.append("route.url must be a URL")
+    if rtype_route in ACTIONABLE and not (route.get("who") and route.get("how")):
+        errs.append(f"{rtype_route} needs who and how: an actionable route is the point")
+    if rtype_route not in ACTIONABLE and not (route.get("notes") or route.get("who")):
+        errs.append(f"{rtype_route} needs a note saying why there is no application route")
     award = rec["award"]
     if award.get("amount") is None and not award.get("amount_note"):
         errs.append("a null amount needs an amount_note explaining what is missing")
