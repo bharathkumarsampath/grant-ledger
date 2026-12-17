@@ -4113,5 +4113,194 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "The Kyoto Prize states what was recognised as an 'achievement digest' heading rather than a sentence. It is the foundation's own wording, so it is typed selection_citation, but it reads differently from a Nobel or MacArthur citation."
+  },
+  {
+    "id": "holberg-2025-gayatri-spivak",
+    "funder": {
+      "name": "University of Bergen (Holberg Prize)",
+      "country": "NO",
+      "type": "prize body",
+      "awards_index": "https://holbergprize.org/prizes-and-laureates/holbergprize/holberg-prize-laureates/"
+    },
+    "programme": {
+      "name": "Holberg Prize",
+      "cycle": "2025",
+      "url": "https://holbergprize.org/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Gayatri Chakravorty Spivak",
+        "type": "individual",
+        "location": "Columbia University, US"
+      }
+    ],
+    "award": {
+      "amount": 6000000,
+      "currency": "NOK",
+      "year": 2025,
+      "date": "2025-03",
+      "duration_months": null,
+      "amount_note": "The announcement states the award of NOK 6,000,000."
+    },
+    "purpose": "For groundbreaking interdisciplinary research in comparative literature, translation, postcolonial studies, political philosophy and feminist theory.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "She receives the prize for her groundbreaking interdisciplinary research in comparative literature, translation, postcolonial studies, political philosophy, and feminist theory.",
+      "is_funder_words": true,
+      "source_url": "https://holbergprize.org/news/holbergprize-to-gayatri-chakravorty-spivak/"
+    },
+    "sources": [
+      {
+        "url": "https://holbergprize.org/news/holbergprize-to-gayatri-chakravorty-spivak/",
+        "what": "Announcement: the citation, the prize sum and the ceremony"
+      },
+      {
+        "url": "https://holbergprize.org/wp-content/uploads/sites/2/2025/03/ENG_Citation_HP_2025_Gayatri_Chakravorty_Spivak.pdf",
+        "what": "The committee's full citation, published as a PDF"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The committee publishes a separate citation PDF, which is the fullest form of a written reason I have seen for a humanities prize."
+  },
+  {
+    "id": "balzan-2024-john-braithwaite",
+    "funder": {
+      "name": "International Balzan Prize Foundation",
+      "country": "IT",
+      "type": "prize body",
+      "awards_index": "https://www.balzan.org/en/prizewinners"
+    },
+    "programme": {
+      "name": "Balzan Prize for Restorative Justice",
+      "cycle": "2024",
+      "url": "https://www.balzan.org/en",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "John Braithwaite",
+        "type": "individual",
+        "location": "Australian National University, Australia"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "CHF",
+      "year": 2024,
+      "date": "2024",
+      "duration_months": null,
+      "amount_note": "The prizewinner page does not state the sum, so the amount is recorded as null."
+    },
+    "purpose": "For his contribution to the theoretical development and dissemination of the practice of contemporary restorative justice.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "For his contribution to the theoretical development and dissemination of the practice of contemporary restorative justice, for his commitment to the service of institutions and social construction, for his work of high scientific and editorial dissemination, for his dedication to the cultural growth of the youngest generations in the values of restorative justice.",
+      "is_funder_words": true,
+      "source_url": "https://www.balzan.org/en/prizewinners/john-braithwaite"
+    },
+    "sources": [
+      {
+        "url": "https://www.balzan.org/en/prizewinners/john-braithwaite",
+        "what": "Prizewinner page: the citation and the laudatio"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Balzan publishes both a citation and a longer laudatio per prizewinner."
+  },
+  {
+    "id": "wolf-2023-chuan-he",
+    "funder": {
+      "name": "Wolf Foundation",
+      "country": "IL",
+      "type": "prize body",
+      "awards_index": "https://wolffund.org.il/category/the-wolf-prize-winners/"
+    },
+    "programme": {
+      "name": "Wolf Prize in Chemistry",
+      "cycle": "2023",
+      "url": "https://wolffund.org.il/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Chuan He",
+        "type": "individual",
+        "location": "University of Chicago, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023",
+      "duration_months": null,
+      "amount_note": "The laureate page does not state the sum, so the amount is recorded as null."
+    },
+    "purpose": "For discovering reversible RNA methylation and its role in the regulation of gene expression.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "for discovering reversible RNA methylation and its role in the regulation of gene expression",
+      "is_funder_words": true,
+      "source_url": "https://wolffund.org.il/chuan-he/"
+    },
+    "sources": [
+      {
+        "url": "https://wolffund.org.il/chuan-he/",
+        "what": "Laureate page: award citation and affiliation at the time of the award"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The page also carries the co-laureate's citation; the record lists the laureate whose citation is quoted."
+  },
+  {
+    "id": "shaw-2026-candes-de-lellis",
+    "funder": {
+      "name": "Shaw Prize Foundation",
+      "country": "HK",
+      "type": "prize body",
+      "awards_index": "https://www.shawprize.org/en/prizes-laureates/all-laureates-and-selection-committees/all-laureates"
+    },
+    "programme": {
+      "name": "Shaw Prize in Mathematical Sciences",
+      "cycle": "2026",
+      "url": "https://www.shawprize.org/en",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Emmanuel Candès",
+        "type": "individual",
+        "location": "Stanford University, US"
+      },
+      {
+        "name": "Camillo De Lellis",
+        "type": "individual",
+        "location": "Institute for Advanced Study, US"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "The contribution page states the prize is awarded in equal shares but not the sum, so the amount is recorded as null."
+    },
+    "purpose": "For breakthrough contributions applying deep techniques from mathematical analysis to information theory, signal processing and statistics, and to singularities in geometric measure theory and fluid dynamics.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "for their breakthrough contributions to the use of deep techniques from mathematical analysis to rigorously understand applied problems in information theory, signal processing and statistics on the one hand, and to the study of singularities in geometric measure theory and fluid dynamics on the other.",
+      "is_funder_words": true,
+      "source_url": "https://www.shawprize.org/en/prizes-laureates/mathematical-sciences/year-of-laureates/2026-mathematical-sciences/contribution"
+    },
+    "sources": [
+      {
+        "url": "https://www.shawprize.org/en/prizes-laureates/mathematical-sciences/year-of-laureates/2026-mathematical-sciences/contribution",
+        "what": "Contribution page: the citation and the two laureates"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A Hong Kong prize with a citation shared by two laureates, awarded in equal shares."
   }
 ]
