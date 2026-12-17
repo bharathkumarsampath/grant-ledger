@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a seed of records taken all the way through: funder, programme, award, recipient, amount, and the funder's words with a link to where they were published.
 
 ```
-data/grants.json        28 records across 6 funders
+data/grants.json        36 records across 6 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -137,13 +137,13 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | Funder | Records | Reason types |
 | --- | --- | --- |
 | MacArthur Foundation (Fellows) | 22 | selection_citation |
+| Coefficient Giving (formerly Open Philanthropy) | 9 | funder_rationale, purpose_statement |
 | Bill & Melinda Gates Foundation | 2 | purpose_statement |
-| Coefficient Giving (formerly Open Philanthropy) | 1 | funder_rationale |
 | Wellcome Trust | 1 | project_abstract |
 | US National Science Foundation | 1 | project_abstract |
 | BIRAC, Government of India | 1 | none_published |
 
-The MacArthur block is the 2023 class, twenty Fellows, each with the Foundation's own citation. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
+The MacArthur block is the 2023 class, twenty Fellows, each with the Foundation's own citation. The Coefficient Giving block mixes older pages that explain the decision with newer pages that only state the purpose, typed accordingly. The BIRAC record exists because it is the honest Indian case: recipients are published, amounts and reasons are not.
 
 ## What this repo does not have
 
