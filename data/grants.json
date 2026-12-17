@@ -5038,5 +5038,349 @@
       "deadline": "",
       "notes": "No application route is published on the contribution page."
     }
+  },
+  {
+    "id": "birac-big-23-medical-devices",
+    "funder": {
+      "name": "Biotechnology Industry Research Assistance Council (BIRAC), Government of India",
+      "country": "IN",
+      "type": "government-backed biotech agency",
+      "awards_index": "https://birac.nic.in/big.php"
+    },
+    "programme": {
+      "name": "Biotechnology Ignition Grant (BIG), round 23",
+      "cycle": "BIG-23",
+      "url": "https://birac.nic.in/big.php",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Sridhar P",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Kushal Soni",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "YRR Edutech Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "FOOTRYX Healthcare Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Prithu Prasad",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Marche Healthcare Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Sujatha M",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Easescan Medtech Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Ezymind Healthcare Pvt Ltd",
+        "type": "company",
+        "location": "India"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "INR",
+      "year": 2024,
+      "date": "2024",
+      "duration_months": 18,
+      "amount_note": "The published awardee list gives proposal reference, applicant name and final score but no per-award amount. The scheme itself provides grant-in-aid of INR 50 lakh for 18 months."
+    },
+    "purpose": "Early-stage biotech ignition funding for the medical devices category of BIG round 23.",
+    "reason": {
+      "type": "none_published",
+      "text": "",
+      "is_funder_words": false,
+      "source_url": "https://birac.nic.in/webcontent/1706009241_BIG_23_Final_Awardees.pdf"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Young startups and entrepreneurs.",
+      "how": "Apply to the Biotechnology Ignition Grant call for the current round.",
+      "url": "https://birac.nic.in/big.php",
+      "deadline": "Per round.",
+      "notes": "BIG provides grant-in-aid of INR 50 lakh for 18 months."
+    },
+    "sources": [
+      {
+        "url": "https://birac.nic.in/webcontent/1706009241_BIG_23_Final_Awardees.pdf",
+        "what": "Final list of BIG 23 awardees, medical devices category, with final scores"
+      },
+      {
+        "url": "https://birac.nic.in/big.php",
+        "what": "Programme page: grant-in-aid of INR 50 lakh for 18 months"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The list publishes selection scores, which is more than most Indian programmes publish, but still no reasons and no amounts. A person can apply to the next round, so the route is real even though the reason is missing."
+  },
+  {
+    "id": "wellcome-2026-strep-a-exposure-immunity",
+    "funder": {
+      "name": "Wellcome Trust",
+      "country": "UK",
+      "type": "charitable foundation",
+      "awards_index": "https://wellcome.org/research-funding/funding-portfolio/funded-grants"
+    },
+    "programme": {
+      "name": "Wellcome funded grants portfolio",
+      "cycle": "2026",
+      "url": "https://wellcome.org/research-funding/schemes",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Prof Thushan de Silva",
+        "type": "individual",
+        "location": "University of Sheffield, UK"
+      },
+      {
+        "name": "Prof Ed Clarke",
+        "type": "individual",
+        "location": "London School of Hygiene and Tropical Medicine, Gambia"
+      },
+      {
+        "name": "Prof Henrik Salje",
+        "type": "individual",
+        "location": "University of Cambridge, UK"
+      },
+      {
+        "name": "Prof Nicole Moreland",
+        "type": "individual",
+        "location": "University of Auckland, New Zealand"
+      },
+      {
+        "name": "Dr Eunice Kiamba",
+        "type": "individual",
+        "location": "London School of Hygiene & Tropical Medicine, UK"
+      },
+      {
+        "name": "Dr Reuben McGregor",
+        "type": "individual",
+        "location": "University of Auckland, New Zealand"
+      },
+      {
+        "name": "Dr Danika Hill",
+        "type": "individual",
+        "location": "Monash University, Australia"
+      },
+      {
+        "name": "Dr Effua Usuf",
+        "type": "individual",
+        "location": "London School of Hygiene & Tropical Medicine, UK"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "GBP",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "The public page lists the year, the grantholders and a project summary but no award amount."
+    },
+    "purpose": "To decode early life exposure and immunity to Streptococcus pyogenes, the bacterium behind rheumatic heart disease.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Streptococcus pyogenes (Strep A) causes 500,000 deaths annually, largely through immune sequelae leading to Rheumatic Heart Disease.",
+      "is_funder_words": false,
+      "source_url": "https://wellcome.org/research-funding/funding-portfolio/funded-grants/decoding-early-life-exposure-and-immunity"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Researchers apply to a Wellcome scheme.",
+      "how": "Apply through the scheme pages; several schemes, including the Early-Career Awards, accept applications at any time.",
+      "url": "https://wellcome.org/research-funding/schemes",
+      "deadline": "Rolling for some schemes; others run rounds.",
+      "notes": "The grant page does not name the scheme the award came from."
+    },
+    "sources": [
+      {
+        "url": "https://wellcome.org/research-funding/funding-portfolio/funded-grants/decoding-early-life-exposure-and-immunity",
+        "what": "Grant page: year, eight grantholders and institutions, project summary"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "An eight-institution consortium, which is the shape of a Wellcome collaborative award."
+  },
+  {
+    "id": "wellcome-2026-tunnelling-nanotube-mitochondria",
+    "funder": {
+      "name": "Wellcome Trust",
+      "country": "UK",
+      "type": "charitable foundation",
+      "awards_index": "https://wellcome.org/research-funding/funding-portfolio/funded-grants"
+    },
+    "programme": {
+      "name": "Wellcome funded grants portfolio",
+      "cycle": "2026",
+      "url": "https://wellcome.org/research-funding/schemes",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Dr Emily Glover",
+        "type": "individual",
+        "location": "University of Bristol, UK"
+      }
+    ],
+    "award": {
+      "amount": null,
+      "currency": "GBP",
+      "year": 2026,
+      "date": "2026",
+      "duration_months": null,
+      "amount_note": "The public page lists the year, the grantholder and a project summary but no award amount."
+    },
+    "purpose": "To study how tunnelling nanotubes mediate the transfer of mitochondria between cells.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Biological tissues have traditionally been viewed as assemblies of autonomous cells but emerging evidence shows that fundamental organelles can be dynamically shared between cells, reshaping tissues into integrated, responsive systems rather than isolated cellular units.",
+      "is_funder_words": false,
+      "source_url": "https://wellcome.org/research-funding/funding-portfolio/funded-grants/structural-and-mechanistic-basis-tunnelling"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Researchers apply to a Wellcome scheme.",
+      "how": "Apply through the scheme pages; several schemes accept applications at any time.",
+      "url": "https://wellcome.org/research-funding/schemes",
+      "deadline": "Rolling for some schemes; others run rounds.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://wellcome.org/research-funding/funding-portfolio/funded-grants/structural-and-mechanistic-basis-tunnelling",
+        "what": "Grant page: year, grantholder and institution, project summary"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A single-investigator award, to sit beside the consortium record."
+  },
+  {
+    "id": "nsf-2026-award-2636137",
+    "funder": {
+      "name": "US National Science Foundation",
+      "country": "US",
+      "type": "government agency",
+      "awards_index": "https://www.nsf.gov/awardsearch/"
+    },
+    "programme": {
+      "name": "Condensed Matter Physics (CAREER)",
+      "cycle": "2026",
+      "url": "https://www.nsf.gov/funding/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Louisiana State University",
+        "type": "university",
+        "location": "Baton Rouge, Louisiana, US"
+      }
+    ],
+    "award": {
+      "amount": 437209,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-12-10",
+      "duration_months": null,
+      "amount_note": "Funds obligated, as published in the award record."
+    },
+    "purpose": "Multimodal probes of magnetic frustration and spin-charge coupling in correlated metals.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "Quantum materials hold promise for transformative advances in computing, information storage, and sensing. Pursuing this opportunity requires understanding how magnetism and electron motion work together to enable new material properties.",
+      "is_funder_words": false,
+      "source_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2636137"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Researchers and institutions may submit proposals to the programme solicitation.",
+      "how": "Submit through NSF's funding opportunities for Condensed Matter Physics.",
+      "url": "https://www.nsf.gov/funding/",
+      "deadline": "Per solicitation; the CAREER programme runs an annual window.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://api.nsf.gov/services/v1/awards/2636137.json",
+        "what": "NSF Award Search API record: title, awardee, funds obligated, date, program, PI, abstract"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "PI Xiaojian Bai."
+  },
+  {
+    "id": "nsf-2026-award-2601782",
+    "funder": {
+      "name": "US National Science Foundation",
+      "country": "US",
+      "type": "government agency",
+      "awards_index": "https://www.nsf.gov/awardsearch/"
+    },
+    "programme": {
+      "name": "Cell, Developmental and Physiological Sciences (Collaborative Research)",
+      "cycle": "2026",
+      "url": "https://www.nsf.gov/funding/",
+      "open_calls": true
+    },
+    "recipients": [
+      {
+        "name": "Auburn University",
+        "type": "university",
+        "location": "Auburn, Alabama, US"
+      }
+    ],
+    "award": {
+      "amount": 445114,
+      "currency": "USD",
+      "year": 2026,
+      "date": "2026-07-15",
+      "duration_months": null,
+      "amount_note": "Funds obligated, as published in the award record. One part of a collaborative award."
+    },
+    "purpose": "An integrative approach to freshwater mussel physiological responses to multiple stressors.",
+    "reason": {
+      "type": "project_abstract",
+      "text": "This collaborative project examines responses of two freshwater mussel species to changes in water temperature (Tw) and sedimentation regimes (Tss), using a combination of subcellular biomarkers, physiological experiments, field studies, and Dynamic Energy Budget (DEB) modeling.",
+      "is_funder_words": false,
+      "source_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2601782"
+    },
+    "route": {
+      "type": "open_call",
+      "who": "Researchers and institutions may submit proposals to the programme solicitation.",
+      "how": "Submit through NSF's funding opportunities for the programme named in the record.",
+      "url": "https://www.nsf.gov/funding/",
+      "deadline": "Per solicitation.",
+      "notes": ""
+    },
+    "sources": [
+      {
+        "url": "https://api.nsf.gov/services/v1/awards/2601782.json",
+        "what": "NSF Award Search API record: title, awardee, funds obligated, date, program, PI, abstract"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "PI James Stoeckel."
   }
 ]
