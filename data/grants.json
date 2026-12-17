@@ -347,24 +347,96 @@
       "open_calls": true
     },
     "recipients": [
-      {"name": "Trish-I", "type": "company", "location": "India"},
-      {"name": "Mr. Davinder Siwal", "type": "individual", "location": "India"},
-      {"name": "Biolockey Healthworks Pvt. Ltd", "type": "company", "location": "India"},
-      {"name": "CrisprBits Private Limited", "type": "company", "location": "India"},
-      {"name": "Mr. Samir K. Maji", "type": "individual", "location": "India"},
-      {"name": "Mr. Vinay Kumar Diddi", "type": "individual", "location": "India"},
-      {"name": "Mr Banhimitra Kundu", "type": "individual", "location": "India"},
-      {"name": "Ms. Jayanti Kumari", "type": "individual", "location": "India"},
-      {"name": "Ms. Devhuti Palan", "type": "individual", "location": "India"},
-      {"name": "Diagopreutic Private limited", "type": "company", "location": "India"},
-      {"name": "Papyrus Diagnostics Private Limited", "type": "company", "location": "India"},
-      {"name": "Curexel Technologies Private Limited", "type": "company", "location": "India"},
-      {"name": "ForschmedX Private Limited", "type": "company", "location": "India"},
-      {"name": "Samaritan AI Private Limited", "type": "company", "location": "India"},
-      {"name": "Mr. Himank Agrawal", "type": "individual", "location": "India"},
-      {"name": "Genoscope Private Limited", "type": "company", "location": "India"},
-      {"name": "Galanto Innovations Pvt Ltd", "type": "company", "location": "India"},
-      {"name": "Neo Avishkars Private Limited", "type": "company", "location": "India"}
+      {
+        "name": "Trish-I",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Mr. Davinder Siwal",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Biolockey Healthworks Pvt. Ltd",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "CrisprBits Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Mr. Samir K. Maji",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Mr. Vinay Kumar Diddi",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Mr Banhimitra Kundu",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Ms. Jayanti Kumari",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Ms. Devhuti Palan",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Diagopreutic Private limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Papyrus Diagnostics Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Curexel Technologies Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "ForschmedX Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Samaritan AI Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Mr. Himank Agrawal",
+        "type": "individual",
+        "location": "India"
+      },
+      {
+        "name": "Genoscope Private Limited",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Galanto Innovations Pvt Ltd",
+        "type": "company",
+        "location": "India"
+      },
+      {
+        "name": "Neo Avishkars Private Limited",
+        "type": "company",
+        "location": "India"
+      }
     ],
     "award": {
       "amount": null,
@@ -393,5 +465,905 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "Included because it is the honest Indian case: recipients are published, amounts and reasons are not. The record keeps the recipients and says none_published rather than inventing a rationale."
+  },
+  {
+    "id": "macarthur-fellows-2023-a-park-williams",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "A. Park Williams",
+        "type": "individual",
+        "location": "Los Angeles, California"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": null,
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Uncovering new insights into how climate change influences drought, wildfires, and tree mortality.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/a-park-williams"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/a-park-williams",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Oceanography, Atmospheric Sciences, and Meteorology. Age 42 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-ada-limon",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Ada Limón",
+        "type": "individual",
+        "location": "Lexington, Kentucky"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Counterbalancing grief with wonder in works that heighten our awareness of the natural world and our connections to one another.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/ada-limon"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/ada-limon",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Poetry. Age 47 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-amber-wutich",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Amber Wutich",
+        "type": "individual",
+        "location": "Tempe, Arizona"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Documenting the impact of water insecurity on human well‑being and the social infrastructure communities use to cope with inadequate water.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/amber-wutich"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/amber-wutich",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Cultural Anthropology. Age 45 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-andrea-armstrong",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Andrea Armstrong",
+        "type": "individual",
+        "location": "New Orleans, Louisiana"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Bringing transparency to detention policies, conditions of confinement, and deaths in U.S. prisons and jails.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/andrea-armstrong"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/andrea-armstrong",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Legal Studies. Age 48 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-carolyn-lazard",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Carolyn Lazard",
+        "type": "individual",
+        "location": "Philadelphia, Pennsylvania"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Exploring the limits of aesthetic perception and using accessibility as a creative tool for collective practices of care.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/carolyn-lazard"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/carolyn-lazard",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 3-D Visual Art. Age 36 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-courtney-bryan",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Courtney Bryan",
+        "type": "individual",
+        "location": "New Orleans, Louisiana"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Melding elements of jazz, classical, and sacred music in works that reverberate with social and political issues of our time.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/courtney-bryan"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/courtney-bryan",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 41 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-diana-greene-foster",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Diana Greene Foster",
+        "type": "individual",
+        "location": "San Francisco, California"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Investigating how reproductive healthcare policies and access impact individuals’ physical, mental, and socioeconomic well-being.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/diana-greene-foster"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/diana-greene-foster",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Health Policy. Age 52 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-dyani-white-hawk",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Dyani White Hawk",
+        "type": "individual",
+        "location": "Shakopee, Minnesota"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Illuminating the enduring strength, presence, and influence of Indigenous artistic practices within modern and contemporary art.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/dyani-white-hawk"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/dyani-white-hawk",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 2-D Visual Art. Age 46 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-e-tendayi-achiume",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "E. Tendayi Achiume",
+        "type": "individual",
+        "location": "Los Angeles, California"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Reframing foundational concepts of international law at the intersection of racial justice and global migration.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/e-tendayi-achiume"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/e-tendayi-achiume",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Immigration. Age 41 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-ian-bassin",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Ian Bassin",
+        "type": "individual",
+        "location": "Washington, District of Columbia"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Working to strengthen the structures, norms, and institutions that make the United States a democracy.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/ian-bassin"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/ian-bassin",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil Society and Community Organizing. Age 47 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-imani-perry",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Imani Perry",
+        "type": "individual",
+        "location": "Cambridge, Massachusetts"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Giving fresh context to history and the cultural expressions forged by Black Americans in the face of injustice.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/imani-perry"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/imani-perry",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: American History. Age 51 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-jason-d-buenrostro",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Jason D. Buenrostro",
+        "type": "individual",
+        "location": "Cambridge, Massachusetts"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Developing methods and technologies that advance our understanding of the mechanisms regulating gene expression.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/jason-d-buenrostro"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/jason-d-buenrostro",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Genetics and Molecular Biology. Age 35 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-lester-mackey",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Lester Mackey",
+        "type": "individual",
+        "location": "Cambridge, Massachusetts"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Pioneering statistical and machine learning techniques to solve data science problems with real-world relevance.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/lester-mackey"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/lester-mackey",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Computer Science and Electrical Engineering. Age 38 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-linsey-marr",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Linsey Marr",
+        "type": "individual",
+        "location": "Blacksburg, Virginia"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Examining indoor and outdoor air quality and the airborne transmission of infectious bioaerosols.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/linsey-marr"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/linsey-marr",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Civil and Environmental Engineering. Age 48 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-lucy-hutyra",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Lucy Hutyra",
+        "type": "individual",
+        "location": "Boston, Massachusetts"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Investigating impacts of urbanization on environmental carbon cycle dynamics.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/lucy-hutyra"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/lucy-hutyra",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Plant Sciences and Forestry/Forest Science. Age 47 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-manuel-munoz",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Manuel Muñoz",
+        "type": "individual",
+        "location": "Tucson, Arizona"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": null,
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Depicting with empathy and nuance the Mexican American communities of California’s Central Valley.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/manuel-munoz"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/manuel-munoz",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Fiction and Nonfiction Writing. Age 51 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-maria-magdalena-campos-pons",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "María Magdalena Campos-Pons",
+        "type": "individual",
+        "location": "Nashville, Tennessee"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Exploring personal and collective histories across the Caribbean with a distinctive and expansive visual style.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/maria-magdalena-campos-pons"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/maria-magdalena-campos-pons",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: 2-D Visual Art. Age 64 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-patrick-makuakane",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Patrick Makuakāne",
+        "type": "individual",
+        "location": "San Francisco, California"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Blending traditional hula with contemporary music and movements and uplifting Hawaiian culture and history.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/patrick-makuakane"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/patrick-makuakane",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Choreography and Dance. Age 62 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-raven-chacon",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Raven Chacon",
+        "type": "individual",
+        "location": "Red Hook, New York"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Creating musical works that cut across boundaries of visual art and performance to illuminate landscapes, their inhabitants, and histories.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/raven-chacon"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/raven-chacon",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Music Performance and Composition. Age 45 at the time of the award."
+  },
+  {
+    "id": "macarthur-fellows-2023-rina-foygel-barber",
+    "funder": {
+      "name": "John D. and Catherine T. MacArthur Foundation",
+      "country": "US",
+      "type": "private foundation",
+      "awards_index": "https://www.macfound.org/programs/awards/fellows/results"
+    },
+    "programme": {
+      "name": "MacArthur Fellows",
+      "cycle": "2023",
+      "url": "https://www.macfound.org/programs/awards/fellows/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Rina Foygel Barber",
+        "type": "individual",
+        "location": "Chicago, Illinois"
+      }
+    ],
+    "award": {
+      "amount": 800000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-10-04",
+      "duration_months": 60,
+      "amount_note": "Standard MacArthur Fellowship: $800,000 paid over five years, no strings attached."
+    },
+    "purpose": "Unrestricted support for the recipient's own work.",
+    "reason": {
+      "type": "selection_citation",
+      "text": "Developing tools to reduce false positives and improve confidence in high-dimensional data models.",
+      "is_funder_words": true,
+      "source_url": "https://www.macfound.org/fellows/class-of-2023/rina-foygel-barber"
+    },
+    "sources": [
+      {
+        "url": "https://www.macfound.org/fellows/class-of-2023/rina-foygel-barber",
+        "what": "Fellow page: citation, location, age at award, area of focus, long description of the work"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 40 at the time of the award."
   }
 ]
