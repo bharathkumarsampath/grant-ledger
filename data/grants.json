@@ -1365,5 +1365,375 @@
     ],
     "last_verified": "2026-12-17",
     "notes": "Citation is the Foundation's published statement of why this Fellow was chosen. Area of focus: Mathematics, Statistics, and Probability. Age 40 at the time of the award."
+  },
+  {
+    "id": "coefficient-giving-2020-80000-hours",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Global Catastrophic Risks Capacity Building",
+      "cycle": "2020",
+      "url": "https://coefficientgiving.org/funds/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "80,000 Hours",
+        "type": "nonprofit",
+        "location": "UK"
+      }
+    ],
+    "award": {
+      "amount": 3457284,
+      "currency": "USD",
+      "year": 2020,
+      "date": "2020-03-09",
+      "duration_months": null,
+      "amount_note": "Grant amount as published."
+    },
+    "purpose": "General support for an organisation that aims to solve skill bottlenecks for career paths in what it considers to be the world's most pressing problems.",
+    "reason": {
+      "type": "funder_rationale",
+      "text": "This grant follows our February 2019 support and falls within our focus area of growing and empowering the community of people focused on global catastrophic risk reduction. While we see the basic pros and cons of this support similarly to what we've presented in past writeups on the matter, our ultimate grant figure was set by the aggregated judgments of our committee for effective altruism support.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/80000-hours-general-support-2020/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/80000-hours-general-support-2020/",
+        "what": "Grant page: amount, date, what the grantee does, why the funder made the grant"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Shows that a rationale can be about process and confidence as much as about the grantee: the amount came from a committee's aggregated judgment."
+  },
+  {
+    "id": "coefficient-giving-2016-cisac-megan-palmer",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Biosecurity & Pandemic Preparedness",
+      "cycle": "2016",
+      "url": "https://coefficientgiving.org/funds/biosecurity-pandemic-preparedness/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Stanford University, Center for International Security and Cooperation",
+        "type": "university",
+        "location": "Stanford, California, US"
+      }
+    ],
+    "award": {
+      "amount": 643415,
+      "currency": "USD",
+      "year": 2016,
+      "date": "2016-10-24",
+      "duration_months": 24,
+      "amount_note": "Two years of support, renewable for a third year conditional on satisfactory progress."
+    },
+    "purpose": "To support Megan Palmer's work on biosecurity governance.",
+    "reason": {
+      "type": "funder_rationale",
+      "text": "Dr. Palmer's policy research is focused on developing ways to improve the governance of biological science and technology, and we believe her work is well aligned with Open Philanthropy Project goals to reduce the risk of the misuse of advanced biotechnology.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/center-for-international-security-and-cooperation-megan-palmers-biosecurity-research-2016/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/center-for-international-security-and-cooperation-megan-palmers-biosecurity-research-2016/",
+        "what": "Grant page: amount, duration, what the work is, why the funder supported it"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "The reason names the fit between the person's research and the funder's goal, which is the sentence an applicant can learn from."
+  },
+  {
+    "id": "coefficient-giving-2017-genspace-diybio",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Biosecurity & Pandemic Preparedness",
+      "cycle": "2017",
+      "url": "https://coefficientgiving.org/funds/biosecurity-pandemic-preparedness/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Genspace",
+        "type": "nonprofit",
+        "location": "Brooklyn, New York, US"
+      },
+      {
+        "name": "North Carolina State University",
+        "type": "university",
+        "location": "Raleigh, North Carolina, US"
+      }
+    ],
+    "award": {
+      "amount": 706750,
+      "currency": "USD",
+      "year": 2017,
+      "date": "2017-07-04",
+      "duration_months": 36,
+      "amount_note": "Two grants over three years: $454,025 to Genspace and $252,725 to North Carolina State University."
+    },
+    "purpose": "To evaluate and support the creation of biosafety and biosecurity practices in DIYbio labs.",
+    "reason": {
+      "type": "funder_rationale",
+      "text": "We decided to recommend these grants for several reasons: We are not aware of much other work in this area. There is a lack of basic information on how many DIYbio labs exist and what work is being done there, and we are not aware of any existing guidance for DIYbio labs on how to approach biosafety and biosecurity.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/genspace-diybio-labs-project/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/genspace-diybio-labs-project/",
+        "what": "Grant page: both amounts, the project's two parts, and a numbered list of reasons"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Two recipients on one decision, which is why recipients is a list."
+  },
+  {
+    "id": "coefficient-giving-2016-cape-town-geomagnetics",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Global Catastrophic Risks",
+      "cycle": "2016",
+      "url": "https://coefficientgiving.org/funds/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Trevor Gaunt",
+        "type": "individual",
+        "location": "University of Cape Town, South Africa"
+      },
+      {
+        "name": "University of Cape Town",
+        "type": "university",
+        "location": "Cape Town, South Africa"
+      }
+    ],
+    "award": {
+      "amount": 493425,
+      "currency": "USD",
+      "year": 2016,
+      "date": "2016-09-05",
+      "duration_months": 36,
+      "amount_note": "Over three years."
+    },
+    "purpose": "To research the potential risks that geomagnetic storms could pose to the electric power system.",
+    "reason": {
+      "type": "funder_rationale",
+      "text": "We view this as a low-risk, shovel-ready grant in a medium-priority area. We believe that Professor Gaunt's proposed projects address important questions directly using reasonable methods.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/university-of-cape-town-geomagnetics-research/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/university-of-cape-town-geomagnetics-research/",
+        "what": "Grant page: amount, duration, the risk being studied, and the funder's assessment of the proposal"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A candid reason: the funder rates the area medium priority and the proposal shovel-ready, which is more useful to an applicant than praise."
+  },
+  {
+    "id": "coefficient-giving-2020-future-of-humanity-institute",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Global Catastrophic Risks Capacity Building",
+      "cycle": "2020",
+      "url": "https://coefficientgiving.org/funds/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Future of Humanity Institute, University of Oxford",
+        "type": "university",
+        "location": "Oxford, UK"
+      }
+    ],
+    "award": {
+      "amount": 939263,
+      "currency": "USD",
+      "year": 2020,
+      "date": "2020-06-18",
+      "duration_months": null,
+      "amount_note": "Grant amount as published; updated in October 2020."
+    },
+    "purpose": "To support new DPhil positions at a multidisciplinary institute working on global catastrophic risks.",
+    "reason": {
+      "type": "funder_rationale",
+      "text": "This grant follows our July 2018 support, which was intended to support work on risks from advanced artificial intelligence, biosecurity and pandemic preparedness, and macrostrategy. While we see the basic pros and cons of this support similarly to what we've presented in past writeups on the matter, our ultimate grant figure was set by the aggregated judgments of our committee reviewing the grant proposal.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/future-of-humanity-institute-new-dphil-positions/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/future-of-humanity-institute-new-dphil-positions/",
+        "what": "Grant page: amount, date, purpose, and the reasoning behind the figure"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Renewal logic in the funder's own words: prior support, then a committee-set figure."
+  },
+  {
+    "id": "coefficient-giving-2018-givewell",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Global Health & Development",
+      "cycle": "2018",
+      "url": "https://coefficientgiving.org/funds/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "GiveWell",
+        "type": "nonprofit",
+        "location": "US"
+      }
+    ],
+    "award": {
+      "amount": 751179,
+      "currency": "USD",
+      "year": 2018,
+      "date": "2018-07-11",
+      "duration_months": null,
+      "amount_note": "General operating support."
+    },
+    "purpose": "General operating support for a nonprofit dedicated to finding outstanding giving opportunities.",
+    "reason": {
+      "type": "funder_rationale",
+      "text": "We expect this grant to increase the availability of high-quality information and analysis about charities and giving opportunities, thereby increasing the impact of donors who use GiveWell's research.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/givewell-general-support-2018/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/givewell-general-support-2018/",
+        "what": "Grant page: amount, date, purpose, expected effect"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A reason stated as an expected effect rather than a judgment of the grantee."
+  },
+  {
+    "id": "coefficient-giving-2023-aiddata",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Global Aid Policy",
+      "cycle": "2023",
+      "url": "https://coefficientgiving.org/funds/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "AidData, William & Mary",
+        "type": "university",
+        "location": "Williamsburg, Virginia, US"
+      }
+    ],
+    "award": {
+      "amount": 250000,
+      "currency": "USD",
+      "year": 2023,
+      "date": "2023-04-10",
+      "duration_months": null,
+      "amount_note": "General support."
+    },
+    "purpose": "General support for a research lab that seeks to make development finance more transparent and effective.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "AidData is a research lab at William & Mary that seeks to make development finance more transparent and effective.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/aiddata-general-support/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/aiddata-general-support/",
+        "what": "Grant page: amount, date, and a one-paragraph description with no reasoning section"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "Newer Coefficient Giving pages are often this short: the amount and what the grantee does, with no published reasoning. Typed purpose_statement rather than dressed up as a reason."
+  },
+  {
+    "id": "coefficient-giving-2024-global-challenges-project",
+    "funder": {
+      "name": "Coefficient Giving (formerly Open Philanthropy)",
+      "country": "US",
+      "type": "grantmaking foundation",
+      "awards_index": "https://www.openphilanthropy.org/grants/"
+    },
+    "programme": {
+      "name": "Global Catastrophic Risks Capacity Building",
+      "cycle": "2024",
+      "url": "https://coefficientgiving.org/funds/",
+      "open_calls": false
+    },
+    "recipients": [
+      {
+        "name": "Global Challenges Project",
+        "type": "nonprofit",
+        "location": ""
+      }
+    ],
+    "award": {
+      "amount": 441000,
+      "currency": "USD",
+      "year": 2024,
+      "date": "2024-05-07",
+      "duration_months": null,
+      "amount_note": "Grant amount as published."
+    },
+    "purpose": "To support student workshops on reducing risks from AI and biotechnology.",
+    "reason": {
+      "type": "purpose_statement",
+      "text": "Open Philanthropy recommended a grant of $441,000 to the Global Challenges Project to support student workshops on reducing risks from AI and biotechnology. This follows our March 2023 support and falls within our focus area of Global Catastrophic Risks Capacity Building.",
+      "is_funder_words": true,
+      "source_url": "https://www.openphilanthropy.org/grants/global-challenges-project-general-support-2024/"
+    },
+    "sources": [
+      {
+        "url": "https://www.openphilanthropy.org/grants/global-challenges-project-general-support-2024/",
+        "what": "Grant page: amount, date, purpose, prior support"
+      }
+    ],
+    "last_verified": "2026-12-17",
+    "notes": "A renewal where the page states the purpose and the prior grant, but not why the renewal was approved."
   }
 ]
