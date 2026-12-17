@@ -22,6 +22,7 @@ Never write a reason from inference. "They fund AI safety so this was probably a
    - `none_published`: the funder publishes the award but no reason.
 6. Set `is_funder_words` true only for the first three.
 7. Put the URL you copied from in `reason.source_url`, and list every page you used in `sources`.
+7a. Fill `route`. If someone can apply or be nominated, say who and how, and give the deadline. If they cannot, say so in `notes`. A prize with no application route is worth keeping, but it must not look like an opportunity.
 8. Set `last_verified` to the date you read the pages.
 9. Run `python3 scripts/validate.py`.
 
