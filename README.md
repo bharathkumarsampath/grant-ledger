@@ -7,7 +7,7 @@ Most grant directories tell you where to apply. Almost none tell you who won las
 This repo is a data model, a rule, and a corpus of records taken all the way through: funder, programme, award, recipient, amount, the funder's words with a link to where they were published, and whether a person can act on the programme.
 
 ```
-data/grants.json        97 records across 23 funders
+data/grants.json        100 records across 23 funders
 schema/grant.schema.json
 scripts/validate.py     python3 scripts/validate.py
 CONTRIBUTING.md         the rule, in checklist form
@@ -95,7 +95,7 @@ A citation with no way in is a museum piece. Every record carries a `route`, and
 
 | Route | Records | What it means |
 | --- | --- | --- |
-| open_call | 13 | anyone eligible may apply |
+| open_call | 16 | anyone eligible may apply |
 | open_nomination | 1 | anyone may nominate |
 | entry | 1 | a submission route with published rules |
 | nomination | 60 | laureates are nominated by invited people |
@@ -165,7 +165,7 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | William and Flora Hewlett Foundation | 4 | purpose_statement |
 | Alfred P. Sloan Foundation | 3 | purpose_statement |
 | European Commission (Horizon Europe, via CORDIS) | 2 | project_abstract |
-| John S. and James L. Knight Foundation | 2 | purpose_statement |
+| John S. and James L. Knight Foundation | 5 | purpose_statement |
 | Infosys Science Foundation (India) | 2 | selection_citation |
 | International Mathematical Union (Fields Medal) | 2 | selection_citation |
 | Nobel Foundation | 1 | selection_citation |
