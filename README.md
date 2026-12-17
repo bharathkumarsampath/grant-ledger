@@ -96,8 +96,8 @@ A citation with no way in is a museum piece. Every record carries a `route`, and
 | Route | Records | What it means |
 | --- | --- | --- |
 | open_call | 20 | anyone eligible may apply |
-| open_nomination | 1 | anyone may nominate |
-| entry | 1 | a submission route with published rules |
+| open_nomination | 3 | anyone may nominate |
+| entry | 4 | a submission route with published rules |
 | nomination | 60 | laureates are nominated by invited people |
 | invitation_only | 22 | grants are made by invitation |
 
@@ -198,12 +198,12 @@ One JSON object per award, in `data/grants.json`. The fields that carry the idea
 | University of Bergen (Holberg Prize) | 1 | selection_citation |
 | Hyatt Foundation (Pritzker Architecture Prize) | 1 | selection_citation |
 | ACM (Turing Award) | 1 | selection_citation |
-| Columbia University (Pulitzer Prizes) | 1 | selection_citation |
+| Columbia University (Pulitzer Prizes) | 4 | selection_citation |
 | Inamori Foundation (Kyoto Prize) | 1 | selection_citation |
 | International Balzan Prize Foundation | 1 | selection_citation |
 | Wolf Foundation | 1 | selection_citation |
 | Shaw Prize Foundation | 1 | selection_citation |
-| Right Livelihood Foundation | 1 | selection_citation |
+| Right Livelihood Foundation | 3 | selection_citation |
 | Wellcome Trust | 3 | project_abstract |
 | European Innovation Council (EIC Accelerator) | 2 | purpose_statement |
 | Echoing Green | 2 | project_abstract |
