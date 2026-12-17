@@ -3,30 +3,72 @@
   "title": "Grant record",
   "description": "One award, its recipients, and what the funder said about it. Every reason must trace to a URL the funder published.",
   "type": "object",
-  "required": ["id", "funder", "programme", "recipients", "award", "purpose", "reason", "sources", "last_verified"],
+  "required": [
+    "id",
+    "funder",
+    "programme",
+    "recipients",
+    "award",
+    "purpose",
+    "reason",
+    "sources",
+    "last_verified",
+    "route"
+  ],
   "additionalProperties": false,
   "properties": {
-    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
     "funder": {
       "type": "object",
-      "required": ["name", "country", "type", "awards_index"],
+      "required": [
+        "name",
+        "country",
+        "type",
+        "awards_index"
+      ],
       "additionalProperties": false,
       "properties": {
-        "name": { "type": "string" },
-        "country": { "type": "string", "description": "ISO 3166-1 alpha-2, or GLOBAL" },
-        "type": { "type": "string" },
-        "awards_index": { "type": "string", "format": "uri" }
+        "name": {
+          "type": "string"
+        },
+        "country": {
+          "type": "string",
+          "description": "ISO 3166-1 alpha-2, or GLOBAL"
+        },
+        "type": {
+          "type": "string"
+        },
+        "awards_index": {
+          "type": "string",
+          "format": "uri"
+        }
       }
     },
     "programme": {
       "type": "object",
-      "required": ["name", "url", "open_calls"],
+      "required": [
+        "name",
+        "url",
+        "open_calls"
+      ],
       "additionalProperties": false,
       "properties": {
-        "name": { "type": "string" },
-        "cycle": { "type": "string" },
-        "url": { "type": "string", "format": "uri" },
-        "open_calls": { "type": "boolean" }
+        "name": {
+          "type": "string"
+        },
+        "cycle": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "open_calls": {
+          "type": "boolean"
+        }
       }
     },
     "recipients": {
@@ -34,41 +76,108 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["name", "type"],
+        "required": [
+          "name",
+          "type"
+        ],
         "additionalProperties": false,
         "properties": {
-          "name": { "type": "string" },
-          "type": { "enum": ["individual", "company", "university", "nonprofit", "government", "consortium", "other"] },
-          "location": { "type": "string" }
+          "name": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "individual",
+              "company",
+              "university",
+              "nonprofit",
+              "government",
+              "consortium",
+              "other"
+            ]
+          },
+          "location": {
+            "type": "string"
+          }
         }
       }
     },
     "award": {
       "type": "object",
-      "required": ["amount", "currency", "year", "amount_note"],
+      "required": [
+        "amount",
+        "currency",
+        "year",
+        "amount_note"
+      ],
       "additionalProperties": false,
       "properties": {
-        "amount": { "type": ["number", "null"], "minimum": 0 },
-        "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
-        "year": { "type": "integer" },
-        "date": { "type": ["string", "null"] },
-        "duration_months": { "type": ["integer", "null"] },
-        "amount_note": { "type": "string" }
+        "amount": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "year": {
+          "type": "integer"
+        },
+        "date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "duration_months": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "amount_note": {
+          "type": "string"
+        }
       }
     },
-    "purpose": { "type": "string", "description": "What the money is for, in plain terms." },
+    "purpose": {
+      "type": "string",
+      "description": "What the money is for, in plain terms."
+    },
     "reason": {
       "type": "object",
-      "required": ["type", "text", "is_funder_words", "source_url"],
+      "required": [
+        "type",
+        "text",
+        "is_funder_words",
+        "source_url"
+      ],
       "additionalProperties": false,
       "properties": {
         "type": {
-          "enum": ["selection_citation", "funder_rationale", "purpose_statement", "project_abstract", "none_published"],
+          "enum": [
+            "selection_citation",
+            "funder_rationale",
+            "purpose_statement",
+            "project_abstract",
+            "none_published"
+          ],
           "description": "selection_citation: the funder's statement of why this recipient was chosen. funder_rationale: the funder's longer writeup of the decision. purpose_statement: what the money is for, not why this recipient. project_abstract: the recipient's own description of the work. none_published: the funder publishes the award but no reason."
         },
-        "text": { "type": "string" },
-        "is_funder_words": { "type": "boolean", "description": "True only when the quoted words are the funder's own about the award." },
-        "source_url": { "type": "string", "format": "uri" }
+        "text": {
+          "type": "string"
+        },
+        "is_funder_words": {
+          "type": "boolean",
+          "description": "True only when the quoted words are the funder's own about the award."
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        }
       }
     },
     "sources": {
@@ -76,15 +185,66 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["url", "what"],
+        "required": [
+          "url",
+          "what"
+        ],
         "additionalProperties": false,
         "properties": {
-          "url": { "type": "string", "format": "uri" },
-          "what": { "type": "string" }
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "what": {
+            "type": "string"
+          }
         }
       }
     },
-    "last_verified": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
-    "notes": { "type": "string" }
+    "last_verified": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "route": {
+      "type": "object",
+      "description": "Whether a person can act on this programme, and how. Every record carries one, because a record a reader cannot apply to must say so.",
+      "required": [
+        "type",
+        "url"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "enum": [
+            "open_call",
+            "open_nomination",
+            "entry",
+            "nomination",
+            "invitation_only",
+            "none"
+          ],
+          "description": "open_call: anyone eligible may apply. open_nomination: anyone may nominate. entry: a submission route with rules. nomination: laureates are nominated by invited people. invitation_only: grants are made by invitation. none: no route exists."
+        },
+        "who": {
+          "type": "string"
+        },
+        "how": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "deadline": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
   }
 }
